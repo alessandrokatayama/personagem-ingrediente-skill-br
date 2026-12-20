@@ -17,6 +17,7 @@
   compridos.
 - Exemplo do hot dog sem caminhos de arquivos que não estão no repositório.
 - `README-instalacao.md` sem o ZIP inexistente e com as duas referências.
+- Licença CC BY-NC 4.0 (arquivo `LICENSE` e seção no README).
 
 ## 1.0.1 — 2026-12-20
 
