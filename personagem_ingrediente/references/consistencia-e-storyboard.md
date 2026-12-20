@@ -35,7 +35,9 @@ storyboard, pede aprovação e só então gera.
 12. **Trava de ordem da receita.** Ingredientes na ordem aprovada, um por vez.
     O que caiu no recipiente não some nem muda de lugar. Punchline por último.
 13. **Trava de nojo seguro.** Nojo cartunesco, nunca gráfico. Nada de fluido
-    corporal realista, ferida ou sofrimento.
+    corporal realista, ferida ou sofrimento. Seguir as regras de filtro de
+    conteúdo do SKILL.md: saída pelas costas só com "small hole", nunca em
+    personagem comprido e em pé, e nunca reenviar um prompt recusado.
 14. **Direitos.** Não copiar personagem, cena-assinatura, nome ou marca de outro
     criador, não usar rosto de pessoa real sem autorização e não usar música
     protegida. Elenco sempre original do usuário.
@@ -133,7 +135,7 @@ only [ÚNICA MUDANÇA APROVADA]. Add no new character, no extra
 object, no text, no watermark, no logo.
 [DESCRIÇÕES LITERAIS DA BÍBLIA, NA ORDEM DO ELENCO]
 Vertical 9:16, photorealistic 3D Pixar-style, 40mm lens look, f/2.8, shallow
-depth of field, warm soft window light.
+depth of field, [LUZ DO CENÁRIO APROVADO].
 ```
 
 ## Tamanhos de vídeo (perguntar e sugerir)
