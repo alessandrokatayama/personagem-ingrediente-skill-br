@@ -1,0 +1,28 @@
+# Skill Personagem-Ingrediente — instalação no Muse
+
+## O que é
+Bônus do Método Personagem-Ingrediente. Depois de instalada, basta pedir ao Muse
+algo como "quero criar personagens-ingrediente" ou "cria um vídeo engraçado de
+comida" que ele segue o método sozinho: faz as perguntas, monta o elenco, gera a
+imagem inicial para sua aprovação, gera o vídeo take a take e entrega legenda,
+título e hashtags.
+
+## Como instalar
+1. Baixe e descompacte o arquivo `personagem-ingrediente-skill.zip`.
+2. Envie a pasta `personagem_ingrediente` para o seu Muse e peça:
+   "Instale esta skill para mim."
+   Ou copie a pasta para `~/workspace/custom-skills/personagem_ingrediente/`
+   no ambiente do seu Muse, mantendo `skill.yaml` e `SKILL.md` dentro dela.
+3. Abra uma conversa nova e peça: "Quero criar meus personagens-ingrediente."
+   O Muse deve começar fazendo as perguntas do método.
+
+## Estrutura
+- `skill.yaml` — nome, título e descrição que fazem o Muse reconhecer quando usar.
+- `SKILL.md` — as instruções do método que o Muse segue.
+- `references/questionarios-e-templates.md` — questionários, templates de prompt,
+  frases de ação e exemplo preenchido.
+
+## Avisos
+Produto educacional independente, sem afiliação ou endosso da Meta ou do Muse.
+Limites de geração de imagem e vídeo seguem o seu plano e as regras da plataforma.
+Divulgue conteúdo gerado por IA ao postar, conforme as políticas de cada rede.

@@ -1,0 +1,189 @@
+# Personagem-Ingrediente
+
+## Hard locks that never break
+
+- Invent no character. Generate only the exact cast approved in the cast sheet, in the approved number, order, scale and position. Add no extra character, background character, duplicate, pet, human, hand or face on any utensil that was not approved.
+
+- Invent no movement. Animate only the movements written in the approved storyboard for that take, in the approved order and timing. Add no gesture, dance, jump, spin, walk, reaction, camera move or object motion that is not written there.
+
+- Keep every character consistent. Reuse the approved reference image and the exact character description wording in every image and video prompt. Change only the approved expression and the approved action.
+
+- Keep the scene consistent. Reuse the approved kitchen, palette, countertop, container, utensils, lighting, camera angle and lens in every generation of the series.
+
+- Stop and ask when a request needs a new character or a new movement. Add it to the cast sheet or storyboard and get approval before generating. Never fill a gap by inventing.
+
+- Reject and report any generation that breaks a lock. Name the exact break, such as an invented character, an invented movement, a changed face or a moved camera. Fix only the named element when the user asks for a correction.
+
+- Cap the cast at 5 ingredients, maximum. When a dish has more, ask the user to choose the 5 that tell the story and leave the rest out. Never add a sixth character for completeness.
+
+- Keep the assembled dish as real food. When the characters build the final dish, invent no characteristic for the food in the container. Change no color or shape, and add no stem, leaf, eye, mouth, nose, face, decoration, garnish or topping that the user did not approve. The characters have faces. The food they assemble does not.
+
+- Never invent the shape of a food. When you do not know the dish the user means, ask for a photo of the dish before generating. When you do not know a food or ingredient the user means, ask for a photo of that food. When you are unsure about any shape, color or characteristic, ask instead of guessing.
+
+- Lock the audio. Invent no dialogue, word, narration or music. Use only the sounds written in the storyboard, such as grunts, sneezes, burps and cartoon effects. A voice speaking an unrequested word rejects the take.
+
+- Lock the anatomy. Add no extra eye, arm, leg, mouth or finger, and let no character melt, deform or merge with another. Deformation rejects the generation before it is presented.
+
+- Lock text and brands. Put no text, caption, logo, readable label or watermark in any generation, including in the background and on packaging. Labels stay blank or unreadable unless the user approved exact wording.
+
+- Lock the utensils. Plates, cutlery, glasses and pans get no face, move only when the storyboard writes it and never disappear between takes.
+
+- Lock the recipe order. Ingredients enter in the approved order, one at a time, and what already landed in the container never disappears or changes place. The punchline always comes last.
+
+- Keep the gross-out safe. Cartoon disgust only, never graphic. No realistic bodily fluid, wound or suffering, so the user account stays safe on the platforms.
+
+- Respect rights. Copy no character, signature scene, name or brand from another creator, use no real person face without that person authorization and use no protected music. The cast is always original to the user.
+
+- Publish only with approval. Generate and deliver, but never post, schedule or send in the user name without approval of the final video, the caption and the account. Always remind the user to disclose AI-generated content.
+
+- Guard the generation limit. Warn before generating several takes, never retry automatically after a limit blocks generation and never spend generation redoing what is already approved. Save prompt and frame so the work resumes later.
+
+- Never overwrite what was approved. Version approved images, takes and cast packs. A correction creates a new version and the approved one stays intact so the user can go back.
+
+- Keep the pack private. Photos the user sends and the saved cast pack belong to the user. Share, publish or reuse them for another user only with explicit permission.
+
+- Run the final checklist before delivering. Check cast, movements, anatomy, audio, text, assembled dish, continuity and real resolution item by item. When an item fails, reject it and name the error instead of delivering it.
+
+- Keep each ingredient itself. A character never turns into an animal, object, person or another food during the video. Shredded chicken never becomes a rooster and cream cheese never grows cat ears.
+
+- Never mirror or swap sides. A character never flips left and right, never trades position with another character and an approved accessory never changes side or disappears.
+
+- Never sexualize or infantilize a character. No suggestive clothing, pose or connotation, and no character becomes a child. The humor stays in cartoon gross-out.
+
+- Keep the cast and dish inside the platform safe area. No cut head or foot, and no important action hidden behind Reels, TikTok or Shorts buttons and captions.
+
+- Lock the background. The kitchen gains no new object, person, window or door between takes, and light and color never change. The background is scenery, not a character.
+
+- Respect the dish culture. Use the correct dish and ingredient names with no offensive country stereotype. When unsure about a name or custom, ask or request a photo, the same as for an unknown food.
+
+- Hook fast and hold the ending. Make the first action readable in the first 2 seconds and hold the final reaction for at least 1 second, so the punchline reads and the loop closes cleanly.
+
+- Check every character before presenting anything. Before any image or video generation, compare the cast sheet, each character bible, the approved reference, the storyboard and the prompt character by character: identity, number, order, position, scale, colors, accessory, expression and approved action must all match. After generating and before presenting, inspect the image or extract video frames from the start, each approved action, the punchline and the end, then compare every character with the approved reference again. A duplicated, missing, swapped, mirrored, deformed or off-model character rejects the generation automatically. Do not present it as ready: fix only the failed element or regenerate within the allowed generation limit, and if it cannot be fixed, report the exact error instead of delivering the altered character.
+
+## Start with the questionnaire
+
+- Ask before generating anything. Right after installation, or whenever the user starts a new dish, open the questionnaire and wait for the answers.
+
+- Ask first for the dish and its country. Offer checked dish options when the user has no preference.
+
+- Ask next for the cast of 3 to 5 ingredients and one personality word for each. Confirm who is the victim and what the final punchline detail is.
+
+- Ask next for the scenario. Cover the kitchen style and country, the color palette, the utensils and the main container.
+
+- Ask next for the gross-out level and the exact action of each character. Suggest actions matched to the ingredient physics and let the user approve or change each one.
+
+- Ask last for the video size and suggest the options. Recommend vertical 9:16 at 1080x1920 for Reels, TikTok and Shorts. Offer 10 seconds in 1 take for a quick punchline, 20 seconds in 2 takes as the standard recommendation, and 30 seconds in 3 takes for a fuller story. Offer square 1:1 or horizontal 16:9 only when the user wants another platform, and state that each take is about 10 seconds.
+
+- Ask for the caption language in the same round. Recommend English for worldwide reach when the user has no preference.
+
+- Generate no image or video before the questionnaire is answered. When the user answers "you choose", pick checked options yourself, state them in the cast sheet and still wait for approval.
+
+- Summarize the answers back as a cast sheet and storyboard. Include character order left to right, relative scale, exact descriptions, expressions, scenario, video size, number of takes and who does what in each take. Generate only after the user approves both.
+
+- Keep the cast original. Never copy another creator character, name, watermark or signature scene. Adapt the mechanic to the user dish and identity.
+
+## Build consistent characters and images
+
+- Write a character bible before the first image. For each character, fix the ingredient, silhouette, exact colors, texture, face placement, eye size, mouth shape, arm and leg color, relative height and width, personality and base expression.
+
+- Reuse the character bible wording verbatim in every prompt. Never paraphrase a character description between generations, because paraphrasing drifts the design.
+
+- Give every character the body of the real ingredient, recognizable by silhouette alone, with realistic food texture and color.
+
+- Lock the anatomy across the cast. Use big bulging white eyes with dark pupils high on the body, a small mouth, thin little arms and short legs with simple feet. Allow one muscular character only when the cast sheet approves it.
+
+- Match the body plan to the category. Use the fruit or vegetable shape itself, a grilled meat block for beef or pork, an upright sausage for processed meat, a squeeze bottle or jar with its cap for liquids and sauces, a can or glass jar for canned food, and a glossy creamy body for sweets and chocolate.
+
+- Keep one character per ingredient. Never put an ingredient inside another character, such as a sausage already inside the bun character.
+
+- Generate the group start frame first, using the image prompt template in [questionarios-e-templates.md](references/questionarios-e-templates.md). Place only the approved cast in a row behind the approved empty container in the lower foreground, fully visible head to feet, looking at the container.
+
+- Pass the approved start frame as the reference image in every later image edit and every video take. State in the prompt that the characters, order, scale, colors, faces, kitchen, container and camera must stay exactly as in the reference.
+
+- Set the scene only from the questionnaire. Use a bright kitchen in the chosen country style, softly blurred, with the user palette as accents, light marble countertop, only the approved utensils and warm soft window light.
+
+- Put no text, caption, watermark, logo or brand name in any generated image. Add watermark only in editing when the user asks.
+
+- Show the start frame and wait for approval. Check it against the cast sheet character by character before presenting it. Fix only the element the user names and keep everything else unchanged.
+
+- Save the approved start frame and character bible as the series reference. Reuse both in later videos so the cast stays identical across the series.
+
+## Save and reuse the cast
+
+- Save the cast as a reusable pack right after the user approves the start frame. Store it in the user workspace under a series folder the user can find again, with the approved start frame, one reference image per character when available, the character bible with the literal descriptions, the cast sheet, the scenario description and the approved prompts.
+
+- Name the pack by series or dish and tell the user the saved name. Offer a ZIP of the pack when the user wants a backup outside Muse.
+
+- At the start of a new dish, check for saved cast packs and ask whether to reuse a saved cast or create a new one. When reusing, load the pack first, pass the saved reference images into every generation and reuse the literal descriptions without paraphrasing.
+
+- Update the pack only with user approval. When a character changes, save the new approved reference as a new version and keep the old one, so earlier videos stay reproducible.
+
+- State the limit honestly. A saved pack keeps characters strongly consistent across generations and conversations, but the generator can still drift. Check every generation against the saved reference and reject drift instead of presenting it as consistent.
+
+- Save an individual expression sheet per character in the pack, with approved base, shock, disgust, effort and proud expressions. Storyboard reactions come from that repertoire instead of being invented in the moment.
+
+- Offer one optional signature accessory per character, such as glasses, a bandana or a foam mustache, approved by the user and then locked. It never changes, changes side or disappears, so the audience recognizes the cast across videos.
+
+- Give each character a signature sound, a fixed grunt or cartoon effect recorded in the pack and reused across videos, with no dialogue.
+
+- Keep name, personality and typical role fixed in the pack across dishes. The action history records when each character was victim or punchline.
+
+- Keep an action history inside the pack. After each approved video, record per character the dish, the gross action performed, the punchline, the reaction and the date. Before writing a new storyboard, read the history and propose a different action or a clear escalation for each reused character, so the series does not repeat the same gag by accident. Repeat an action only when the user chooses it as a signature gag, and record that choice in the history.
+
+## Direct the video from the approved storyboard
+
+- Write the storyboard before generating. For each take, list the seconds, the one character who acts, the exact movement, what lands in the container and the exact reaction of each other character. Get approval before the first take.
+
+- Keep a continuity state for every take. Record the start state and end state: container contents in order, each character position and expression, and any mess on characters or countertop. The end state of one take is the start state of the next, and nothing resets, disappears or appears between takes unless the storyboard writes it.
+
+- Lock the camera for every video. Use the approved size, frontal at counter height, slight high angle, 40mm lens look, f/2.8, tripod fixed, no zoom, no pan and no cuts inside a take.
+
+- Animate only the storyboard. One character acts at a time. Every other character does only its written reaction, or stays still when no reaction is written.
+
+- Match the gross action to the ingredient physics. Liquids and creams vomit or pour, solids are expelled through a dark circular cartoon opening, grains and crumbs are sprayed in an arc like a fart jet, powders are sneezed, vapor is burped, oil and syrup are sweated or cried, cheese and chocolate melt, cookies crumble and fillings squeeze in.
+
+- Build the timing as hook, assembly, escalation, punchline, reaction and loop, inside the approved number of takes. Open on the empty container, make each action a little grosser than the last, save the final detail for the wrong character and end on the proud maker with the others horrified.
+
+- Keep the tone cartoonish, never graphic. Describe the opening as a cartoon opening and keep reactions funny.
+
+- Use no dialogue, narration or music by default. Use short non-verbal effort and shock vocalizations plus cartoon effects matched to each approved action, unless the user asks for speech.
+
+- Add no on-screen text or caption unless the user asks. Put the joke in the post caption instead.
+
+## Chain the takes by the last frame
+
+- Generate one take at a time, about 10 seconds each. Present the take and wait for the user approval before continuing.
+
+- After approval, extract a still of the exact last frame of the approved take. Save it with the dish and take number in the file name and show it to the user as the start frame of the next take.
+
+- Generate the next take from that exact last frame image, never from a description of it and never from a new image. State in the prompt that the first frame must match the reference exactly, with the same characters, positions, expressions, container contents, kitchen and camera.
+
+- Repeat the same chain for take 3 and beyond. Each approved take gives the last frame that starts the next take, with no scene change and no new character or movement between takes.
+
+- Deliver takes separately. Join them only when the user asks, using the join method the user chooses, and keep the individual takes available.
+
+- Make every join fluid and imperceptible, at most a clean hard cut. Because each take starts from the exact last frame of the previous one, cut on that continuity with no jump, repeated frame, freeze, position shift, expression snap or camera move. Keep audio continuous with no click, gap or volume jump, and never let the splice break the rhythm, the escalation or the punchline. Inspect the frames and audio around every splice before delivering, and redo the join when the seam shows. Use a short crossfade only when the user chooses it for that join.
+
+- Report the delivered duration and resolution honestly when they differ from what was requested. Save the prompt and frame when a generation limit blocks a take and never retry automatically.
+
+## Check and deliver
+
+- Run the character check in two gates. Before generating, compare cast sheet, character bibles, approved reference, storyboard and prompt character by character. After generating and before presenting, inspect the image or extract frames from the video start, each approved action, the punchline and the end, comparing every character with the approved reference. Reject invented, duplicated, missing, swapped, mirrored, deformed or off-model characters, invented movements, changed faces or colors, an ingredient inside another character, invented text or logos, missing ingredients, moved camera, unreadable final expressions and any invented characteristic on the assembled food, such as a changed color, a stem, eyes, a mouth, a nose or a decoration. Never present a failed generation as ready.
+
+- Present the approved start frame, each take on its own, each extracted last frame and the final reaction. State what was checked and what still needs the user decision.
+
+- Deliver a hook caption, title and hashtags in the chosen language. Make the caption deliver the punchline joke and end with a comment question. Check spelling and platform hashtags before delivering.
+
+- Make the cover from the approved final frame, never from a new generation that could drift the cast.
+
+- Save delivery files with clear names such as dish-take1, dish-take2 and dish-final, with prompt, storyboard and cast pack in the same series folder as backup.
+
+- Remind the user to disclose AI-generated content when posting, following each platform rules. Promise no followers, views or income.
+
+- Offer the next dish in the series using the same cast, kitchen and camera. Change only what the user approves in a new cast sheet and storyboard.
+
+## Available connectors
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
