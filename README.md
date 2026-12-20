@@ -8,10 +8,11 @@ derretendo os próprios ingredientes.
 A skill conduz o método por questionário, monta a ficha do elenco e o
 storyboard, gera a imagem inicial para aprovação, salva o pacote de elenco,
 gera o vídeo take a take encadeado pelo último frame exato e entrega legenda,
-título e hashtags. São **29 travas** de consistência — incluindo a checagem de
+título e hashtags. São **33 travas** de consistência — incluindo a checagem de
 personagens antes de gerar e novamente antes de apresentar qualquer imagem ou
-vídeo, e o enquadramento total: nenhum ingrediente some, sai de cena ou tem
-parte do corpo fora do quadro.
+vídeo, o enquadramento total (ninguém sai de cena, nenhuma parte do corpo fora
+do quadro), reflexo/contato/foco, loop limpo, ingrediente restrito e
+plano B de geração.
 
 ## Instalação em uma linha
 
@@ -42,7 +43,7 @@ gerado antes da aprovação da ficha do elenco e do storyboard.
 - `personagem_ingrediente/skill.yaml` — nome, título e descrição da skill.
 - `personagem_ingrediente/SKILL.md` — instruções completas do método.
 - `personagem_ingrediente/references/` — questionários, templates,
-  consistência, storyboard e as 29 travas.
+  consistência, storyboard e as 33 travas.
 - `personagem_ingrediente/README-instalacao.md` — instalação manual pelo ZIP.
 
 ## Avisos
@@ -51,11 +52,3 @@ Produto educacional independente do Geninho da IA, sem afiliação ou endosso da
 Meta ou do Muse. O método não garante seguidores, visualizações ou renda.
 Limites de geração seguem o plano e as regras de cada plataforma. Divulgue
 conteúdo gerado por IA ao postar, conforme as políticas de cada rede.
-
-## Licença
-
-© 2026 Alessandro Katayama. Licenciado sob
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): você pode usar,
-copiar e adaptar a skill citando o autor, mas não pode usá-la para fins
-comerciais, como vender ou incluir em produto pago. Texto completo em
-[LICENSE](LICENSE).

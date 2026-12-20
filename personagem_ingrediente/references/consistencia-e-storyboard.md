@@ -35,9 +35,7 @@ storyboard, pede aprovação e só então gera.
 12. **Trava de ordem da receita.** Ingredientes na ordem aprovada, um por vez.
     O que caiu no recipiente não some nem muda de lugar. Punchline por último.
 13. **Trava de nojo seguro.** Nojo cartunesco, nunca gráfico. Nada de fluido
-    corporal realista, ferida ou sofrimento. Seguir as regras de filtro de
-    conteúdo do SKILL.md: saída pelas costas só com "small hole", nunca em
-    personagem comprido e em pé, e nunca reenviar um prompt recusado.
+    corporal realista, ferida ou sofrimento.
 14. **Direitos.** Não copiar personagem, cena-assinatura, nome ou marca de outro
     criador, não usar rosto de pessoa real sem autorização e não usar música
     protegida. Elenco sempre original do usuário.
@@ -103,6 +101,31 @@ storyboard, pede aprovação e só então gera.
     Personagem ou parte do corpo fora do quadro em qualquer instante reprova
     a geração automaticamente.
 
+30. **Reflexo, contato e foco.** Nenhum reflexo de personagem na bancada, no
+    recipiente ou em vidro — reflexo vira personagem duplicado visual. Todo
+    personagem com os pés apoiados na bancada e sombra de contato embaixo,
+    nunca flutuando. Elenco inteiro em foco; desfoque só no fundo da cozinha,
+    nenhum personagem desfocado. Reflexo, flutuação ou personagem fora de
+    foco reprova a geração.
+31. **Loop limpo.** O vídeo fecha o loop sem salto: a reação final é segurada
+    e o corte de volta ao início não tem frame repetido, congelamento nem
+    mudança brusca de posição. O áudio do loop não tem clique, buraco nem
+    salto de volume entre o fim e o recomeço. Conferir os últimos e os
+    primeiros frames e o áudio da emenda do loop antes de entregar.
+32. **Ingrediente restrito e utensílio perigoso.** Bebida alcoólica, tabaco ou
+    qualquer ingrediente restrito por idade nunca vira personagem simpático
+    nem é celebrado; se o prato exigir, avisar o risco de restrição na
+    plataforma e só seguir com aprovação explícita. Faca, fogo, óleo quente
+    e utensílio cortante ou perigoso ficam parados no cenário, sem movimento
+    próprio e sem encostar em personagem.
+33. **Estimativa e plano B de geração.** Antes de gerar, estimar e avisar
+    quantas gerações o vídeo consome (imagem inicial + takes + margem de
+    correção). Se o gerador recusar a ação ou errar o mesmo elemento 2 vezes
+    seguidas, parar de repetir o mesmo prompt: suavizar a ação mantendo a
+    piada, simplificar o movimento ou trocar o ângulo do punchline, sempre
+    com aprovação do usuário. Nunca gastar o limite de geração do usuário
+    insistindo no mesmo erro.
+
 ## Melhorias de personagem no pacote salvo
 - Folha individual de expressões aprovadas: base, choque, nojo, esforço e
   orgulho. Reação do storyboard sai desse repertório.
@@ -135,7 +158,7 @@ only [ÚNICA MUDANÇA APROVADA]. Add no new character, no extra
 object, no text, no watermark, no logo.
 [DESCRIÇÕES LITERAIS DA BÍBLIA, NA ORDEM DO ELENCO]
 Vertical 9:16, photorealistic 3D Pixar-style, 40mm lens look, f/2.8, shallow
-depth of field, [LUZ DO CENÁRIO APROVADO].
+depth of field, warm soft window light.
 ```
 
 ## Tamanhos de vídeo (perguntar e sugerir)
