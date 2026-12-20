@@ -22,7 +22,8 @@ field, commercial food photography lighting, 40mm lens look. Exactly [N]
 characters, left to right: 1) [PERSONAGEM 1: formato, cor, textura, expressão];
 2) [PERSONAGEM 2]; 3) [PERSONAGEM 3]; 4) [PERSONAGEM 4]. All looking toward the
 empty [RECIPIENTE], centered composition, [RECIPIENTE] large in the lower
-foreground, characters fully visible head to feet, no food in the [RECIPIENTE]
+foreground, every character fully visible head to feet with margin on all
+four sides, no body part cropped by any edge, no food in the [RECIPIENTE]
 yet, no text, no captions, no watermark, no logo, no brand names, no humans,
 no hands, no extra characters, no ingredient inside another character.
 ```
@@ -42,7 +43,9 @@ da tabela, o que deposita, reação dos outros]. [AÇÃO 2]. [AÇÃO 3]. [AÇÃO
 Finally [PUNCHLINE — o último detalhe saindo do personagem errado, em jato/arco
 sobre os outros, caindo sobre o prato]. Final frame: complete [PRATO] in the
 [RECIPIENTE], [QUEM FEZ O PUNCHLINE] standing proud and smiling, the others
-horrified and disgusted. Hard loop cut back to the empty [RECIPIENTE].
+horrified and disgusted. Every character stays fully in frame for the whole
+video: nobody disappears, exits or is cropped, and no head, arm, hand, leg
+or foot ever leaves the frame. Hard loop cut back to the empty [RECIPIENTE].
 
 Audio: no dialogue, no narration, no music. Only short cartoon non-verbal
 vocalizations of effort and shock ("huh", "uh", "oh") synced to each action and
@@ -57,7 +60,8 @@ No on-screen text, no captions, no watermark, no logo, no brand names.
 no humans, no hands, no text, no captions, no watermark, no logo, no brand
 names, no camera movement, no cuts, no zoom, no pan, no dark lighting, no extra
 characters, no duplicate characters, no ingredient inside another character,
-no realistic gore
+no character out of frame, no cropped body, no cut-off head, arms, hands,
+legs or feet, no character disappearing or exiting the scene, no realistic gore
 ```
 
 ## E. Frases de ação prontas (colar na sequência)

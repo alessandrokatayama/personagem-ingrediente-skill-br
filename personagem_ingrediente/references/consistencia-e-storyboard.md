@@ -49,7 +49,8 @@ storyboard, pede aprovação e só então gera.
 18. **Privacidade do pacote.** Foto enviada e pacote de elenco são do usuário.
     Não compartilhar, publicar ou reusar em outro usuário sem permissão explícita.
 19. **Checklist final obrigatório.** Antes de entregar, conferir elenco,
-    movimentos, anatomia, áudio, texto, prato final, continuidade e resolução
+    enquadramento total de cada personagem e parte do corpo, movimentos,
+    anatomia, áudio, texto, prato final, continuidade e resolução
     real. Item falhou: reprova e nomeia o erro em vez de entregar.
 20. **Ingrediente continua ingrediente.** Personagem nunca vira animal, objeto,
     pessoa ou outro alimento. Frango desfiado não vira galo, catupiry não ganha
@@ -88,6 +89,18 @@ storyboard, pede aprovação e só então gera.
     falhou ou regenerar dentro do limite permitido; se não der para corrigir,
     informar o erro exato em vez de entregar o personagem alterado.
 
+29. **Enquadramento total, ninguém sai de cena.** Todos os ingredientes
+    aprovados ficam enquadrados e visíveis do primeiro ao último frame de
+    toda imagem e todo take. Nenhum personagem some, sai, anda para fora, é
+    cortado por qualquer borda ou fica escondido atrás de outro personagem ou
+    do recipiente. Nenhuma parte do corpo sai do enquadramento em nenhum
+    momento: cabeça, olhos, boca, braços, mãos, pernas, pés e
+    acessório-assinatura sempre inteiros dentro do quadro, inclusive durante
+    a ação nojenta, o punchline e a reação final. Enquadrar o elenco com
+    margem nos quatro lados para até o gesto mais largo caber dentro.
+    Personagem ou parte do corpo fora do quadro em qualquer instante reprova
+    a geração automaticamente.
+
 ## Melhorias de personagem no pacote salvo
 - Folha individual de expressões aprovadas: base, choque, nojo, esforço e
   orgulho. Reação do storyboard sai desse repertório.
@@ -114,7 +127,9 @@ o mouth, worried expression, thin orange arms held nervously, short orange legs"
 Use the reference image as the exact cast and scene. Keep every character
 identical to the reference: same number of characters, same order left to
 right, same faces, colors, scale, positions, kitchen, container, lighting and
-camera. Change only [ÚNICA MUDANÇA APROVADA]. Add no new character, no extra
+camera. Every character stays fully in frame, head to feet, with margin on
+all four sides; no character or body part is cropped by any edge. Change
+only [ÚNICA MUDANÇA APROVADA]. Add no new character, no extra
 object, no text, no watermark, no logo.
 [DESCRIÇÕES LITERAIS DA BÍBLIA, NA ORDEM DO ELENCO]
 Vertical 9:16, photorealistic 3D Pixar-style, 40mm lens look, f/2.8, shallow

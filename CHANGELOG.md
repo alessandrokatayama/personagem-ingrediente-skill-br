@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 — 2026-12-20
+
+- Trava 29 — enquadramento total: todos os ingredientes enquadrados e visíveis
+  do primeiro ao último frame; nenhum personagem some ou sai de cena e nenhuma
+  parte do corpo sai do enquadramento. Fora do quadro reprova a geração.
+
 ## 1.0.0 — 2026-12-20
 
 - Primeira publicação pública da skill `personagem_ingrediente`.

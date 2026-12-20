@@ -8,9 +8,10 @@ derretendo os próprios ingredientes.
 A skill conduz o método por questionário, monta a ficha do elenco e o
 storyboard, gera a imagem inicial para aprovação, salva o pacote de elenco,
 gera o vídeo take a take encadeado pelo último frame exato e entrega legenda,
-título e hashtags. São **28 travas** de consistência — incluindo a checagem de
+título e hashtags. São **29 travas** de consistência — incluindo a checagem de
 personagens antes de gerar e novamente antes de apresentar qualquer imagem ou
-vídeo.
+vídeo, e o enquadramento total: nenhum ingrediente some, sai de cena ou tem
+parte do corpo fora do quadro.
 
 ## Instalação em uma linha
 
@@ -41,7 +42,7 @@ gerado antes da aprovação da ficha do elenco e do storyboard.
 - `personagem_ingrediente/skill.yaml` — nome, título e descrição da skill.
 - `personagem_ingrediente/SKILL.md` — instruções completas do método.
 - `personagem_ingrediente/references/` — questionários, templates,
-  consistência, storyboard e as 28 travas.
+  consistência, storyboard e as 29 travas.
 - `personagem_ingrediente/README-instalacao.md` — instalação manual pelo ZIP.
 
 ## Avisos

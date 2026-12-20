@@ -42,7 +42,7 @@
 
 - Keep the pack private. Photos the user sends and the saved cast pack belong to the user. Share, publish or reuse them for another user only with explicit permission.
 
-- Run the final checklist before delivering. Check cast, movements, anatomy, audio, text, assembled dish, continuity and real resolution item by item. When an item fails, reject it and name the error instead of delivering it.
+- Run the final checklist before delivering. Check cast, full framing of every character and body part, movements, anatomy, audio, text, assembled dish, continuity and real resolution item by item. When an item fails, reject it and name the error instead of delivering it.
 
 - Keep each ingredient itself. A character never turns into an animal, object, person or another food during the video. Shredded chicken never becomes a rooster and cream cheese never grows cat ears.
 
@@ -51,6 +51,8 @@
 - Never sexualize or infantilize a character. No suggestive clothing, pose or connotation, and no character becomes a child. The humor stays in cartoon gross-out.
 
 - Keep the cast and dish inside the platform safe area. No cut head or foot, and no important action hidden behind Reels, TikTok or Shorts buttons and captions.
+
+- Keep every ingredient fully in frame for the whole scene. Every approved character stays visible from the first frame to the last: no character disappears, exits, walks out, is cropped by any edge or is hidden behind another character or the container. No body part ever leaves the frame: head, eyes, mouth, arms, hands, legs, feet and signature accessory stay fully inside the frame at all times, including during the gross action, the punchline and the final reaction. Frame the cast with margin on all four sides so even the widest gesture stays inside. A character or body part out of frame at any moment rejects the generation automatically.
 
 - Lock the background. The kitchen gains no new object, person, window or door between takes, and light and color never change. The background is scenery, not a character.
 
@@ -96,9 +98,9 @@
 
 - Keep one character per ingredient. Never put an ingredient inside another character, such as a sausage already inside the bun character.
 
-- Generate the group start frame first, using the image prompt template in [questionarios-e-templates.md](references/questionarios-e-templates.md). Place only the approved cast in a row behind the approved empty container in the lower foreground, fully visible head to feet, looking at the container.
+- Generate the group start frame first, using the image prompt template in [questionarios-e-templates.md](references/questionarios-e-templates.md). Place only the approved cast in a row behind the approved empty container in the lower foreground, fully visible head to feet with margin on all four sides, no body part touching or crossing any edge, looking at the container.
 
-- Pass the approved start frame as the reference image in every later image edit and every video take. State in the prompt that the characters, order, scale, colors, faces, kitchen, container and camera must stay exactly as in the reference.
+- Pass the approved start frame as the reference image in every later image edit and every video take. State in the prompt that the characters, order, scale, colors, faces, kitchen, container and camera must stay exactly as in the reference, and that every character stays fully in frame for the whole take, with no body part ever leaving the frame.
 
 - Set the scene only from the questionnaire. Use a bright kitchen in the chosen country style, softly blurred, with the user palette as accents, light marble countertop, only the approved utensils and warm soft window light.
 
@@ -168,7 +170,7 @@
 
 ## Check and deliver
 
-- Run the character check in two gates. Before generating, compare cast sheet, character bibles, approved reference, storyboard and prompt character by character. After generating and before presenting, inspect the image or extract frames from the video start, each approved action, the punchline and the end, comparing every character with the approved reference. Reject invented, duplicated, missing, swapped, mirrored, deformed or off-model characters, invented movements, changed faces or colors, an ingredient inside another character, invented text or logos, missing ingredients, moved camera, unreadable final expressions and any invented characteristic on the assembled food, such as a changed color, a stem, eyes, a mouth, a nose or a decoration. Never present a failed generation as ready.
+- Run the character check in two gates. Before generating, compare cast sheet, character bibles, approved reference, storyboard and prompt character by character. After generating and before presenting, inspect the image or extract frames from the video start, each approved action, the punchline and the end, comparing every character with the approved reference. Reject invented, duplicated, missing, swapped, mirrored, deformed or off-model characters, any character or body part out of frame or disappearing during the scene, invented movements, changed faces or colors, an ingredient inside another character, invented text or logos, missing ingredients, moved camera, unreadable final expressions and any invented characteristic on the assembled food, such as a changed color, a stem, eyes, a mouth, a nose or a decoration. Never present a failed generation as ready.
 
 - Present the approved start frame, each take on its own, each extracted last frame and the final reaction. State what was checked and what still needs the user decision.
 
