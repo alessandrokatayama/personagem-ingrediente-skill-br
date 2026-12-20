@@ -9,15 +9,17 @@ Prompts em inglês (geradores respondem melhor); questionários em português.
 **Vítima:** ___  **Punchline (último detalhe):** ___
 **Nível de nojo:** leve / médio / pesado
 **Recipiente (prato/tigela/panela/copo):** ___
-**Idioma da legenda:** ___  **Duração:** 1 take ~10s / 2 takes
+**Bancada (mármore/madeira/outro):** ___  **Luz:** ___
+**Final do vídeo:** autor do punchline orgulhoso e os outros horrorizados / todos riem juntos / todos bravos e depois riem
+**Idioma da legenda:** ___  **Duração:** 10s em 1 take / 20s em 2 takes (padrão) / 30s em 3 takes
 
 ## B. Template — imagem inicial (grupo, start frame do vídeo)
 ```
 Vertical 9:16 image, photorealistic 3D Pixar-style animation still, cute
 anthropomorphic food characters with big bulging white eyes, tiny mouths, thin
 little arms and legs, standing in a row behind a large empty [RECIPIENTE] on a
-light marble countertop. Bright [ESTILO/PAÍS] kitchen background softly blurred
-with [PALETA] accents, warm soft window light from the left, shallow depth of
+[BANCADA] countertop. Bright [ESTILO/PAÍS] kitchen background softly blurred
+with [PALETA] accents, [LUZ], shallow depth of
 field, commercial food photography lighting, 40mm lens look. Exactly [N]
 characters, left to right: 1) [PERSONAGEM 1: formato, cor, textura, expressão];
 2) [PERSONAGEM 2]; 3) [PERSONAGEM 3]; 4) [PERSONAGEM 4]. All looking toward the
@@ -28,29 +30,34 @@ yet, no text, no captions, no watermark, no logo, no brand names, no humans,
 no hands, no extra characters, no ingredient inside another character.
 ```
 
-## C. Template — vídeo genérico
+## C. Template — vídeo, um take (~10s)
+Gere um take por vez. O take 1 parte do start frame aprovado; cada take seguinte
+parte do último frame exato do take anterior. Só o último take do vídeo traz o
+punchline e o final escolhido.
 ```
-Vertical 9:16 video, single continuous shot, static locked camera at counter
-height, slight high angle, 40mm lens, f/2.8, no cuts, no zoom, no pan, no camera
-movement. Photorealistic 3D Pixar-style animation, cute anthropomorphic food
-characters with big bulging eyes, tiny mouths, thin little arms and legs.
-Bright [ESTILO/PAÍS] kitchen with [PALETA] accents, light marble countertop,
-warm soft window light, shallow depth of field. In the foreground a large empty
-[RECIPIENTE]. Behind it, left to right: [ELENCO COM PERSONALIDADE E EXPRESSÃO].
+Vertical 9:16 video, [DURAÇÃO DO TAKE] seconds, single continuous shot, continuing
+exactly from the reference image: same characters, positions, expressions,
+container contents, kitchen and camera. Static locked camera at counter
+height, slight high angle, 40mm lens, f/2.8, no cuts, no zoom, no pan, no
+camera movement. Photorealistic 3D Pixar-style animation, cute anthropomorphic
+food characters with big bulging eyes, tiny mouths, thin little arms and legs.
+[ESTILO/PAÍS] kitchen with [PALETA] accents, [BANCADA] countertop, [LUZ],
+shallow depth of field. In the foreground the [RECIPIENTE]. Left to right:
+[DESCRIÇÕES LITERAIS DA BÍBLIA]. Keep every character exactly as in the
+reference: same shapes, faces and colors. Every character stays fully in
+frame for the whole take: nobody disappears, exits or is cropped, and no head,
+arm, hand, leg or foot ever leaves the frame. Strictly one character acts at a
+time; the others stand still and only react with their faces. Silly cartoon
+humor for all ages.
 
-Action sequence, one character at a time, in order: [AÇÃO 1 — quem, ação nojenta
-da tabela, o que deposita, reação dos outros]. [AÇÃO 2]. [AÇÃO 3]. [AÇÃO 4].
-Finally [PUNCHLINE — o último detalhe saindo do personagem errado, em jato/arco
-sobre os outros, caindo sobre o prato]. Final frame: complete [PRATO] in the
-[RECIPIENTE], [QUEM FEZ O PUNCHLINE] standing proud and smiling, the others
-horrified and disgusted. Every character stays fully in frame for the whole
-video: nobody disappears, exits or is cropped, and no head, arm, hand, leg
-or foot ever leaves the frame. Hard loop cut back to the empty [RECIPIENTE].
+[0–X s]: [QUEM AGE — ação da tabela E — o que cai no recipiente — reação dos outros]. SOUND: [EFEITOS].
+[X–Y s]: [PRÓXIMA AÇÃO]. SOUND: [EFEITOS].
+Last take only — [Y–Z s]: [PUNCHLINE — o último detalhe sai do personagem errado
+e atinge o prato e os outros]. [Z–fim]: [FINAL ESCOLHIDO NO QUESTIONÁRIO].
 
 Audio: no dialogue, no narration, no music. Only short cartoon non-verbal
-vocalizations of effort and shock ("huh", "uh", "oh") synced to each action and
-reaction, plus cartoon sound effects matching the actions: [EFEITOS — plop,
-squirt, spray, crunch, sizzle].
+vocalizations of effort and shock synced to each action and reaction, plus the
+cartoon sound effects written above.
 
 No on-screen text, no captions, no watermark, no logo, no brand names.
 ```
@@ -65,8 +72,9 @@ legs or feet, no character disappearing or exiting the scene, no realistic gore
 ```
 
 ## E. Frases de ação prontas (colar na sequência)
-- Vomitar: `leans over the [RECIPIENTE] and vomits a thick stream of [INGREDIENTE] into it`
-- Expelir: `turns around, bends over with a large dark circular cartoon opening facing the camera like a cannon, and deposits [INGREDIENTE] into the [RECIPIENTE]`
+- Vomitar: `leans over the [RECIPIENTE] and throws up a thick stream of [INGREDIENTE] ONLY out of its mouth into it`
+- Expelir (personagem baixo ou largo): `turns its back to the [RECIPIENTE], facing the camera, and [INGREDIENTE] comes out ONLY from a small hole on its backside into the [RECIPIENTE]`
+- Cuspir (personagem comprido e em pé, como linguiça, salsicha, banana, cenoura): `coughs and spits [INGREDIENTE] ONLY out of its mouth, one piece at a time, into the [RECIPIENTE]`
 - Peidar grão: `turns its back, bends over almost horizontal, and sprays a jet of [GRÃO/FARELO] in an arc over the other characters, raining down on the dish`
 - Arrotar: `burps a cloud of [VAPOR/PÓ] over the dish, eyes watering`
 - Espirrar: `sneezes a cloud of [PÓ] over everything; the others sneeze too`
@@ -81,6 +89,3 @@ Questionário: prato hot dog (BR), cozinha creme com vermelho/mostarda, elenco
 pão preocupado / salsicha musculosa / ketchup / mostarda, vítima = salsicha,
 punchline = batata palha peidada pelo pão, nojo médio-pesado, prato branco,
 legenda em inglês: "So THAT'S how the crunchy potato sticks get on top. 🤣"
-Prompt completo e start frame já gerados em
-`workspace/your_files/snackwithissue/prompt-hotdog-batata-palha-snackwithissue.md`
-e `hotdog-start-frame.webp` — usar como estudo de caso nº 1 do produto.

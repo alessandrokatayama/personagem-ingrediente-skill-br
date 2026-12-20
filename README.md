@@ -51,3 +51,11 @@ Produto educacional independente do Geninho da IA, sem afiliação ou endosso da
 Meta ou do Muse. O método não garante seguidores, visualizações ou renda.
 Limites de geração seguem o plano e as regras de cada plataforma. Divulgue
 conteúdo gerado por IA ao postar, conforme as políticas de cada rede.
+
+## Licença
+
+© 2026 Alessandro Katayama. Licenciado sob
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): você pode usar,
+copiar e adaptar a skill citando o autor, mas não pode usá-la para fins
+comerciais, como vender ou incluir em produto pago. Texto completo em
+[LICENSE](LICENSE).

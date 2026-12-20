@@ -8,7 +8,8 @@ imagem inicial para sua aprovação, gera o vídeo take a take e entrega legenda
 título e hashtags.
 
 ## Como instalar
-1. Baixe e descompacte o arquivo `personagem-ingrediente-skill.zip`.
+1. Baixe o repositório em https://github.com/alessandrokatayama/personagem-ingrediente-skill-br
+   pelo botão **Code → Download ZIP** e descompacte o arquivo.
 2. Envie a pasta `personagem_ingrediente` para o seu Muse e peça:
    "Instale esta skill para mim."
    Ou copie a pasta para `~/workspace/custom-skills/personagem_ingrediente/`
@@ -21,6 +22,9 @@ título e hashtags.
 - `SKILL.md` — as instruções do método que o Muse segue.
 - `references/questionarios-e-templates.md` — questionários, templates de prompt,
   frases de ação e exemplo preenchido.
+- `references/consistencia-e-storyboard.md` — as 29 travas, bíblia do personagem,
+  prompt de imagem consistente, storyboard, estado de continuidade e encadeamento
+  dos takes pelo último frame.
 
 ## Avisos
 Produto educacional independente, sem afiliação ou endosso da Meta ou do Muse.
