@@ -6,10 +6,34 @@ Prompts em inglês (geradores respondem melhor); questionários em português.
 **Prato:** ___  **País/região:** ___  **Cenário (estilo de cozinha):** ___
 **Elenco (3–5 ingredientes, esquerda→direita):** 1.___ 2.___ 3.___ 4.___ 5.___
 **Personalidade de cada um (1 palavra):** ___
-**Vítima:** ___  **Punchline (último detalhe):** ___
+**Vítima (quem recebe tudo):** ___  **Detalhe final/punchline (último a cair):** ___  **Sai de qual personagem:** ___
 **Nível de nojo:** leve / médio / pesado
 **Recipiente (prato/tigela/panela/copo):** ___
-**Idioma da legenda:** ___  **Duração:** 1 take ~10s / 2 takes ~20s (padrão) / 3 takes ~30s
+**Idioma da legenda do post:** português / inglês / outro: ___  **Duração:** 1 take ~10s / 2 takes ~20s (padrão) / 3 takes ~30s
+
+### Pergunta 3 explicada — leia assim para o usuário (sem jargão)
+3) Quem vai sofrer a nojeira — e qual é o detalhe final engraçado?
+Nos vídeos do método, os personagens montam o prato expelindo os próprios
+ingredientes uns sobre os outros. Dois papéis fazem a piada funcionar:
+• A VÍTIMA é o personagem que fica no meio e recebe tudo em cima dele — é a
+  cara de nojo dele que faz o público rir. Normalmente é o ingrediente
+  principal do prato (ex.: a salsicha no hot dog, a carne no hambúrguer).
+• O DETALHE FINAL (o "punchline") é o último ingrediente que cai por cima de
+  tudo, no fim do vídeo, saindo do personagem mais improvável — é a surpresa
+  que fecha a piada (ex.: a batata palha saindo do pão no hot dog; as
+  sementes de gergelim saindo do pão no hambúrguer).
+Então me diz: quem é a vítima do seu prato? E qual detalhe final cai por
+último, saindo de qual personagem? Se não souber, escreve "você escolhe" que
+eu proponho a combinação mais engraçada para o seu prato e você só aprova.
+
+### Pergunta 6 explicada — leia assim para o usuário
+6) A legenda do post vai em português ou em outro idioma? É a legenda
+escrita do post (título, texto e hashtags), não texto dentro do vídeo — o
+vídeo não tem texto na tela. Opções: português (público do Brasil), inglês
+(recomendado para alcance mundial no TikTok/Reels/Shorts) ou outro idioma —
+me diz qual. Se não tiver preferência, escreve "você escolhe". E o tamanho
+do vídeo: 10s em 1 take, 20s em 2 takes (padrão recomendado) ou 30s em
+3 takes?
 
 ## B. Template — imagem inicial (grupo, start frame do vídeo)
 ```

@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.1 — 2026-12-20
+
+- Pergunta 3 do questionário reescrita em linguagem de leigo: explica quem é
+  a vítima (quem fica no meio e recebe tudo) e o detalhe final/punchline (o
+  último ingrediente a cair, saindo do personagem mais improvável), com
+  exemplos (hot dog e hambúrguer) e a opção "você escolhe". Sem mudança nas
+  33 travas nem no fluxo.
+- Pergunta 6 do questionário detalhada: pergunta explicitamente se a legenda
+  do post vai em português ou outro idioma (português, inglês recomendado
+  para alcance mundial, ou outro), esclarecendo que é a legenda escrita do
+  post, não texto dentro do vídeo, com a opção "você escolhe".
+
 ## 1.1.0 — 2026-12-20
 
 - Travas 30–33: reflexo/contato/foco, loop limpo, ingrediente restrito e
