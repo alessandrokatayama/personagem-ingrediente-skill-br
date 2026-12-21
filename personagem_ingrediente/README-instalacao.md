@@ -7,8 +7,11 @@ comida" que ele segue o método sozinho: faz as perguntas, monta o elenco, gera 
 imagem inicial para sua aprovação, gera o vídeo take a take e entrega legenda,
 título e hashtags.
 
+Todas as imagens e todos os vídeos são criados exclusivamente pelo Muse.
+
 ## Como instalar
-1. Baixe e descompacte o arquivo `personagem-ingrediente-skill.zip`.
+1. Baixe o repositório em https://github.com/alessandrokatayama/personagem-ingrediente-skill-br
+   pelo botão **Code → Download ZIP** e descompacte o arquivo.
 2. Envie a pasta `personagem_ingrediente` para o seu Muse e peça:
    "Instale esta skill para mim."
    Ou copie a pasta para `~/workspace/custom-skills/personagem_ingrediente/`
@@ -21,10 +24,14 @@ título e hashtags.
 - `SKILL.md` — as instruções do método que o Muse segue.
 - `references/questionarios-e-templates.md` — questionários, templates de prompt,
   frases de ação e exemplo preenchido.
-- `references/consistencia-e-storyboard.md` — as 33 travas, bíblia do personagem,
-  storyboard, continuidade e encadeamento de takes.
+- `references/consistencia-e-storyboard.md` — as 34 travas, bíblia do personagem,
+  prompt de imagem consistente, storyboard, estado de continuidade e encadeamento
+  dos takes pelo último frame.
 
 ## Avisos
 Produto educacional independente, sem afiliação ou endosso da Meta ou do Muse.
 Limites de geração de imagem e vídeo seguem o seu plano e as regras da plataforma.
 Divulgue conteúdo gerado por IA ao postar, conforme as políticas de cada rede.
+
+© 2026 Alessandro Katayama. Licença CC BY-NC 4.0:
+https://creativecommons.org/licenses/by-nc/4.0/

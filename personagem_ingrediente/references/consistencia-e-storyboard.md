@@ -11,8 +11,6 @@
    literal em todo prompt. Muda só a expressão e a ação aprovadas.
 4. **Consistência de cenário.** Mesma cozinha, paleta, bancada, recipiente,
    utensílios, luz, ângulo e lente em toda a série.
-Precisa de personagem ou movimento novo? Para, pergunta, atualiza a ficha ou o
-storyboard, pede aprovação e só então gera.
 5. **Máximo de 5 ingredientes.** Prato com mais ingredientes: o usuário escolhe
    os 5 que contam a história. Nunca um sexto personagem por completude.
 6. **Prato final é comida de verdade.** Ao montar o prato com todos os elementos,
@@ -27,7 +25,8 @@ storyboard, pede aprovação e só então gera.
 8. **Trava de áudio.** Nenhum diálogo, palavra, narração ou música inventada.
    Só os sons do storyboard: grunhido, espirro, arroto, efeito cartunesco.
 9. **Trava de anatomia.** Nenhum olho, braço, perna, boca ou dedo extra.
-   Personagem não derrete, não deforma e não se funde com outro.
+   Personagem não derrete, não deforma e não se funde com outro, a não ser nas
+   transformações cômicas aprovadas, descritas depois das travas.
 10. **Trava de texto e marca.** Nenhum texto, legenda, logo, rótulo legível ou
     marca d'água na geração, nem no fundo, nem em embalagem.
 11. **Trava de utensílio.** Prato, talher, copo e panela sem rosto, só se movem
@@ -35,9 +34,11 @@ storyboard, pede aprovação e só então gera.
 12. **Trava de ordem da receita.** Ingredientes na ordem aprovada, um por vez.
     O que caiu no recipiente não some nem muda de lugar. Punchline por último.
 13. **Trava de nojo seguro.** Nojo cartunesco, nunca gráfico. Nada de fluido
-    corporal realista, ferida ou sofrimento.
+    corporal realista, ferida ou sofrimento. Seguir as regras de prompt do
+    SKILL.md: saída pelas costas só com "small hole", nunca em personagem
+    comprido e em pé, e nunca reenviar um prompt recusado.
 14. **Direitos.** Não copiar personagem, cena-assinatura, nome ou marca de outro
-    criador, não usar rosto de pessoa real sem autorização e não usar música
+    criador, não citar estúdio de cinema no prompt, não usar rosto de pessoa real sem autorização e não usar música
     protegida. Elenco sempre original do usuário.
 15. **Publicação só com aprovação.** Gerar e entregar, nunca postar, agendar ou
     enviar em nome do usuário sem aprovação do vídeo final, da legenda e da
@@ -67,8 +68,7 @@ storyboard, pede aprovação e só então gera.
 25. **Cultura do prato.** Nome correto do prato e dos ingredientes, sem
     estereótipo ofensivo do país. Na dúvida, pergunta ou pede foto.
 26. **Gancho e reação final.** Primeira ação legível nos 2 primeiros segundos e
-    reação final segurada por pelo menos 1 segundo, para o punchline ser lido e
-    o loop fechar limpo.
+    reação final segurada por pelo menos 1 segundo, para o punchline ser lido.
 27. **Junção fluida dos takes.** Ao juntar, a emenda precisa ser fluida e
     imperceptível, no máximo um corte seco limpo sobre a continuidade do último
     frame. Nada de salto, frame repetido, congelamento, mudança de posição ou
@@ -88,7 +88,6 @@ storyboard, pede aprovação e só então gera.
     automaticamente. Não apresentar como pronto: corrigir só o elemento que
     falhou ou regenerar dentro do limite permitido; se não der para corrigir,
     informar o erro exato em vez de entregar o personagem alterado.
-
 29. **Enquadramento total, ninguém sai de cena.** Todos os ingredientes
     aprovados ficam enquadrados e visíveis do primeiro ao último frame de
     toda imagem e todo take. Nenhum personagem some, sai, anda para fora, é
@@ -99,19 +98,22 @@ storyboard, pede aprovação e só então gera.
     a ação nojenta, o punchline e a reação final. Enquadrar o elenco com
     margem nos quatro lados para até o gesto mais largo caber dentro.
     Personagem ou parte do corpo fora do quadro em qualquer instante reprova
-    a geração automaticamente.
-
+    a geração automaticamente. Uma ação aprovada pode virar o personagem de
+    costas por um instante, desde que o corpo fique inteiro no quadro e ele
+    volte ao próprio lugar.
 30. **Reflexo, contato e foco.** Nenhum reflexo de personagem na bancada, no
     recipiente ou em vidro — reflexo vira personagem duplicado visual. Todo
     personagem com os pés apoiados na bancada e sombra de contato embaixo,
     nunca flutuando. Elenco inteiro em foco; desfoque só no fundo da cozinha,
     nenhum personagem desfocado. Reflexo, flutuação ou personagem fora de
     foco reprova a geração.
-31. **Loop limpo.** O vídeo fecha o loop sem salto: a reação final é segurada
-    e o corte de volta ao início não tem frame repetido, congelamento nem
-    mudança brusca de posição. O áudio do loop não tem clique, buraco nem
-    salto de volume entre o fim e o recomeço. Conferir os últimos e os
-    primeiros frames e o áudio da emenda do loop antes de entregar.
+31. **Loop limpo.** O último take termina com cada personagem no seu lugar e
+    lado aprovados, segura a reação final e o player recomeça o vídeo do
+    primeiro frame. Nunca escrever o corte do loop no prompt. No recomeço, só o
+    recipiente volta a ficar vazio e a sujeira some: nada de frame repetido,
+    congelamento, mudança de câmera ou troca de personagem, nem clique, buraco
+    ou salto de volume no áudio. Conferir os últimos e os primeiros frames e o
+    áudio da emenda antes de entregar.
 32. **Ingrediente restrito e utensílio perigoso.** Bebida alcoólica, tabaco ou
     qualquer ingrediente restrito por idade nunca vira personagem simpático
     nem é celebrado; se o prato exigir, avisar o risco de restrição na
@@ -119,12 +121,28 @@ storyboard, pede aprovação e só então gera.
     e utensílio cortante ou perigoso ficam parados no cenário, sem movimento
     próprio e sem encostar em personagem.
 33. **Estimativa e plano B de geração.** Antes de gerar, estimar e avisar
-    quantas gerações o vídeo consome (imagem inicial + takes + margem de
-    correção). Se o gerador recusar a ação ou errar o mesmo elemento 2 vezes
-    seguidas, parar de repetir o mesmo prompt: suavizar a ação mantendo a
-    piada, simplificar o movimento ou trocar o ângulo do punchline, sempre
-    com aprovação do usuário. Nunca gastar o limite de geração do usuário
-    insistindo no mesmo erro.
+    quantas gerações do Muse o vídeo consome (imagem inicial + takes + margem
+    de correção). Prompt recusado nunca é reenviado igual. Se o Muse errar o
+    mesmo elemento 2 vezes seguidas, parar de repetir o prompt: suavizar a ação
+    mantendo a piada, simplificar o movimento ou trocar o ângulo do punchline,
+    sempre com aprovação do usuário.
+34. **Geração só no Muse.** Toda imagem e todo vídeo são criados exclusivamente
+    pelo Muse: start frame, referências, expressões, takes e correções. Nunca
+    usar, sugerir ou conectar outro gerador, nem quando o Muse recusar ou
+    atingir o limite. Nesse caso, parar, salvar prompt e frame e retomar no
+    Muse depois. Foto do usuário serve só de referência do alimento real.
+
+**Transformações cômicas (derreter, esfarelar, espremer).** Fazem parte da piada
+e continuam sempre disponíveis. Quando o storyboard aprovado der uma delas a um
+personagem, ele pode amolecer e pingar, se jogar no recipiente e esfarelar, ou
+se espremer na base do prato, e as travas 3, 6, 9, 20, 28, 29, 30 e 31 e a checagem
+final não reprovam essa mudança. O storyboard escreve quem se transforma, em que segundo e como fica até
+o fim do vídeo, e o take seguinte mantém esse estado. Tudo acontece dentro do
+quadro, sem sofrimento e sem encostar em outro personagem. Os demais personagens
+seguem todas as travas.
+
+Precisa de personagem ou movimento novo? Pare, pergunte, atualize a ficha ou o
+storyboard, peça aprovação e só então gere.
 
 ## Melhorias de personagem no pacote salvo
 - Folha individual de expressões aprovadas: base, choque, nojo, esforço e
@@ -143,11 +161,11 @@ Para cada personagem, fixar e copiar sem parafrasear em todo prompt:
 - Braços e pernas: cor e formato: ___
 - Escala relativa no elenco: altura ___ largura ___ posição ___
 - Personalidade e expressão base: ___
-Exemplo de descrição travada: "a tall narrow golden hot dog bun character,
+Exemplo de descrição travada: "a short wide golden hot dog bun character,
 smooth glossy soft crust, big bulging white eyes high on the body, small round
 o mouth, worried expression, thin orange arms held nervously, short orange legs"
 
-## Prompt de imagem consistente (start frame e variações)
+## Prompt de imagem consistente no Muse (start frame e variações)
 ```
 Use the reference image as the exact cast and scene. Keep every character
 identical to the reference: same number of characters, same order left to
@@ -157,19 +175,33 @@ all four sides; no character or body part is cropped by any edge. Change
 only [ÚNICA MUDANÇA APROVADA]. Add no new character, no extra
 object, no text, no watermark, no logo.
 [DESCRIÇÕES LITERAIS DA BÍBLIA, NA ORDEM DO ELENCO]
-Vertical 9:16, photorealistic 3D Pixar-style, 40mm lens look, f/2.8, shallow
-depth of field, warm soft window light.
+Vertical 9:16, photorealistic 3D stylized animated film look, 40mm lens look, f/2.8, shallow
+depth of field, [LUZ DO CENÁRIO APROVADO].
 ```
 
 ## Tamanhos de vídeo (perguntar e sugerir)
-- **Formato recomendado:** vertical 9:16, 1080x1920 (Reels, TikTok, Shorts).
+- **Formato recomendado:** vertical 9:16 (Reels, TikTok, Shorts), entregue
+  em 1080x1920. O Muse gera em 720p (720x1280), 24 fps, e o arquivo final é
+  convertido.
   Alternativas só a pedido: quadrado 1:1, horizontal 16:9.
-- **10s, 1 take:** punchline rápido, elenco de 3, uma ação principal.
+- **10s, 1 take:** punchline rápido, elenco de 3.
 - **20s, 2 takes (padrão recomendado):** montagem completa com escalada e
-  punchline, elenco de 4.
-- **30s, 3 takes:** história completa, elenco de 5, reação final mais longa.
-Cada take tem cerca de 10 segundos. Resolução entregue pode diferir da pedida;
+  punchline, elenco de até 4.
+- **30s, 3 takes:** história completa, elenco de até 5, reação final mais longa.
+Elenco maior que o da duração escolhida: avisar e perguntar se aumenta a duração
+ou reduz o elenco. Cada take tem cerca de 10 segundos. Resolução entregue pode diferir da pedida;
 reportar a real.
+
+### Entrega em 1080x1920
+Converter só no fim, depois de aprovar os takes. Se o usuário não quiser juntar,
+converter cada take aprovado separadamente. O encadeamento
+usa sempre os arquivos originais do Muse. Guardar também o original em 720p.
+```
+ffmpeg -i final-720p.mp4 -vf "scale=1080:1920:flags=lanczos,setsar=1" -c:v libx264 -crf 16 -preset slow -pix_fmt yuv420p -c:a copy -movflags +faststart final-1080x1920.mp4
+```
+A conversão ajusta o arquivo ao tamanho das plataformas, sem gastar geração, mas
+não cria detalhe novo. Informar ao usuário: "1080x1920, convertido de 720p".
+Quadrado: `scale=1080:1080`. Horizontal: `scale=1920:1080`.
 
 ## Storyboard por take (aprovar antes de gerar)
 Take __ de __ | Tamanho: ___ | Frame inicial: [start frame / último frame do take anterior]
@@ -195,7 +227,8 @@ e termina orgulhoso com os demais cobertos de batata palha.
 2. Mostrar o take 1 e aguardar aprovação do usuário.
 3. Aprovado: extrair um print do **último frame exato** do take 1, salvar como
    `[prato]-take1-ultimo-frame.png` e mostrar ao usuário.
-4. Gerar o take 2 a partir dessa imagem, com a instrução de que o primeiro
+4. Gerar o take 2 no Muse, continuando o clipe aprovado a partir do frame final
+   quando o Muse oferecer, ou usando essa imagem como referência, com a instrução de que o primeiro
    frame deve ser idêntico à referência: mesmos personagens, posições,
    expressões, conteúdo do recipiente, cozinha e câmera.
 5. Repetir para take 3 em diante: cada take aprovado fornece o último frame
