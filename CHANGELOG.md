@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.3 — 2026-12-21
+
+- `SKILL.md` sem frontmatter: no Muse, nome e descrição ficam só no `skill.yaml`.
+- Frase de instalação confere também a pasta `references`, informa a versão e
+  substitui a versão antiga sem mexer nos pacotes de elenco.
+- Instruções para conferir a instalação e para atualizar.
+
 ## 1.1.2 — 2026-12-21
 
 - Trava 34 — geração só no Muse: toda imagem e todo vídeo são criados
