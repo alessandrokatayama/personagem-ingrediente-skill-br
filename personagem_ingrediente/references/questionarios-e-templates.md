@@ -144,9 +144,9 @@ Para vídeo, acrescente: `No camera movement, no cuts, no zoom, no pan, no music
 
 ## E. Frases de ação prontas (colar na sequência)
 - Vomitar: `leans over the [RECIPIENTE] and throws up a thick stream of [INGREDIENTE] ONLY out of its mouth into it`
-- Expelir (personagem baixo ou largo): `turns around so its back faces the [RECIPIENTE] and the camera, and [INGREDIENTE] comes out ONLY from a small hole on its backside into the [RECIPIENTE], then turns back to its place`
+- Expelir (personagem baixo ou largo): `stays in its own place and turns a full 180 degrees so its face is hidden and its backside points directly at the camera and down toward the [RECIPIENTE] in the foreground, bends forward away from the camera, and [INGREDIENTE] comes out ONLY downward from the small hole centered on its backside, straight into the [RECIPIENTE]; no profile or side view, no hole on its side, flank or belly, no [INGREDIENTE] coming out of its side or mouth; then it turns back to its place and faces the camera again`
 - Cuspir (personagem comprido e em pé, como linguiça, salsicha, banana, cenoura): `coughs and spits [INGREDIENTE] ONLY out of its mouth, one piece at a time, into the [RECIPIENTE]`
-- Peidar grão (personagem baixo ou largo): `turns its back, bends over almost horizontal, and sprays a jet of [GRÃO/FARELO] in an arc over the other characters, raining down on the dish, then turns back to its place`
+- Peidar grão (personagem baixo ou largo): `stays in its own place and turns a full 180 degrees so its face is hidden and its backside points directly at the camera and down toward the [RECIPIENTE], bends forward away from the camera almost horizontal, and sprays a jet of [GRÃO/FARELO] ONLY from the small hole centered on its backside, in an arc over the other characters, raining down on the dish; no profile or side view, no hole or jet from its side; then it turns back to its place and faces the camera again`
 - Arrotar: `burps a cloud of [VAPOR/PÓ] over the dish, eyes watering`
 - Espirrar: `sneezes a cloud of [PÓ] over everything; the others sneeze too`
 - Suar/chorar: `sweats drops of [ÓLEO/CALDA] that drip onto the dish`

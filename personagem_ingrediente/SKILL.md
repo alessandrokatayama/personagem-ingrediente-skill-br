@@ -106,6 +106,8 @@ When a generation breaks any lock, reject it and report it. Name the exact break
 
 - Keep the opening small and neutral. Write "a small hole on its backside" or "its cartoon butt". Never write "cannon", "large dark circular opening" or any wording that describes the opening in detail.
 
+- Lock the backside orientation, or the generator puts the hole on the character's side. For a backside action, the character stays in its own place, turns a full 180 degrees so its face is hidden and its backside points directly at the camera and down toward the container in the foreground, bends forward away from the camera, and the ingredient comes out only downward from the small hole centered on its backside, straight into the container. Write all of that in the action phrase, plus the exclusions: no profile or side view of the character during the action, no hole on its side, flank or belly, and no ingredient coming out of its side or mouth. A generation where the hole or the ingredient stream comes out of the side of the body breaks the lock and is rejected.
+
 - Never use the backside on long, upright characters such as sausage, hot dog, banana, carrot, cucumber or churro dough. Give them a mouth action instead: cough and spit, burp out, or sneeze, one piece at a time.
 
 - Prefer soft words in the prompt. Write "throws up" before "vomits", "silly cartoon humor for all ages" before "gross-out", and "grossed-out faces" before "disgusted".
@@ -194,7 +196,7 @@ Ask the six questions in this order, using the ready texts for questions 3 and 6
 
 - Animate only the storyboard. One character acts at a time. Every other character does only its written reaction, or stays still when no reaction is written.
 
-- Match the gross action to the ingredient physics. Liquids and creams vomit or pour, solids come out of a small hole on the character backside or, for long upright characters, are spat out of the mouth one piece at a time, grains and crumbs are sprayed in an arc like a fart jet, powders are sneezed, vapor is burped, oil and syrup are sweated or cried, cheese and chocolate melt, cookies crumble and fillings squeeze in.
+- Match the gross action to the ingredient physics. Liquids and creams vomit or pour, solids come out only downward from the small hole centered on the character backside, with the character turned a full 180 degrees, face hidden, backside pointing directly at the camera and down toward the container, never from the side of the body; for long upright characters, solids are spat out of the mouth one piece at a time, grains and crumbs are sprayed in an arc like a fart jet, powders are sneezed, vapor is burped, oil and syrup are sweated or cried, cheese and chocolate melt, cookies crumble and fillings squeeze in.
 
 - Build the timing as hook, assembly, escalation, punchline, reaction and loop, inside the approved number of takes. Open take 1 on the empty container, make each action a little grosser than the last, save the final detail for the wrong character and end on the ending the user chose in the questionnaire.
 

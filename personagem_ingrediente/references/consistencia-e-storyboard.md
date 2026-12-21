@@ -36,7 +36,14 @@
 13. **Trava de nojo seguro.** Nojo cartunesco, nunca gráfico. Nada de fluido
     corporal realista, ferida ou sofrimento. Seguir as regras de prompt do
     SKILL.md: saída pelas costas só com "small hole", nunca em personagem
-    comprido e em pé, e nunca reenviar um prompt recusado.
+    comprido e em pé, e nunca reenviar um prompt recusado. Na ação pelas
+    costas, o personagem fica no próprio lugar, vira 180 graus inteiros
+    (rosto escondido, bunda apontando direto para a câmera e para baixo, em
+    direção ao recipiente), inclina para frente, para longe da câmera, e o
+    ingrediente sai só para baixo, do furo pequeno centralizado na bunda,
+    direto no recipiente. Sem vista de perfil, sem furo na lateral, flanco
+    ou barriga e sem ingrediente saindo pelo lado ou pela boca — furo ou
+    jato saindo pela lateral do corpo reprova a geração.
 14. **Direitos.** Não copiar personagem, cena-assinatura, nome ou marca de outro
     criador, não citar estúdio de cinema no prompt, não usar rosto de pessoa real sem autorização e não usar música
     protegida. Elenco sempre original do usuário.

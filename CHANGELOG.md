@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.5 — 2026-12-21
+
+- Correção da ação pelas costas: o personagem fica no próprio lugar, vira
+  180 graus inteiros (rosto escondido, bunda apontando direto para a câmera
+  e para baixo, em direção ao recipiente), inclina para frente, para longe
+  da câmera, e o ingrediente sai só para baixo, do furo pequeno
+  centralizado na bunda, direto no recipiente. Sem vista de perfil, sem
+  furo na lateral, flanco ou barriga e sem ingrediente saindo pelo lado ou
+  pela boca — furo ou jato pela lateral do corpo reprova a geração.
+  Frases de expelir e de peidar grão reescritas com essa orientação.
+
 ## 1.1.4 — 2026-12-21
 
 - Tamanho padrão grande do personagem (trava 29): elenco junto ocupando
