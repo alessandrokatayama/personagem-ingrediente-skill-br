@@ -98,7 +98,19 @@
     a ação nojenta, o punchline e a reação final. Enquadrar o elenco com
     margem nos quatro lados para até o gesto mais largo caber dentro.
     Personagem ou parte do corpo fora do quadro em qualquer instante reprova
-    a geração automaticamente. Uma ação aprovada pode virar o personagem de
+    a geração automaticamente. **Tamanho padrão do personagem** (salvo se o
+    usuário pedir outro tamanho): personagens grandes e em destaque, nunca
+    pequenos ou distantes — juntos, o elenco ocupa cerca de 85% a 90% da
+    largura do quadro, o personagem mais alto tem cerca de um terço da
+    altura do quadro (30% a 35%), as cabeças ficam na parte superior do
+    meio do quadro e os pés por volta de 65% a 70% da altura, com o
+    recipiente grande em primeiro plano abaixo dos pés e só uma margem
+    pequena e visível de cada lado (cerca de 3% a 6% da largura). O
+    enquadramento total manda no tamanho: se aumentar cortar qualquer
+    personagem ou parte do corpo, diminuir o elenco só o suficiente para
+    a margem voltar. Imagem ou take com personagem pequeno/distante, com
+    bancada ou cozinha vazia dominando a cena, reprova e regenera no
+    tamanho padrão. Uma ação aprovada pode virar o personagem de
     costas por um instante, desde que o corpo fique inteiro no quadro e ele
     volte ao próprio lugar.
 30. **Reflexo, contato e foco.** Nenhum reflexo de personagem na bancada, no
@@ -131,6 +143,15 @@
     usar, sugerir ou conectar outro gerador, nem quando o Muse recusar ou
     atingir o limite. Nesse caso, parar, salvar prompt e frame e retomar no
     Muse depois. Foto do usuário serve só de referência do alimento real.
+35. **Imagem sempre em JPEG.** Toda imagem gerada — imagem inicial,
+    referências de personagem, folha de expressões, último frame extraído
+    de take e capa — é salva e entregue em JPEG de alta qualidade (.jpg),
+    salvo se o usuário pedir outro formato. Se o Muse devolver WebP, PNG
+    ou outro formato, converter para JPEG antes de apresentar, salvar no
+    pacote do elenco ou usar como referência, mantendo a resolução e
+    conferindo o arquivo convertido. Nunca apresentar ou salvar imagem
+    gerada em outro formato como entrega final. Take de vídeo mantém o
+    formato de vídeo.
 
 **Transformações cômicas (derreter, esfarelar, espremer).** Fazem parte da piada
 e continuam sempre disponíveis. Quando o storyboard aprovado der uma delas a um

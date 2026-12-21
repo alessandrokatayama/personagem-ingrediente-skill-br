@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.4 — 2026-12-21
+
+- Tamanho padrão grande do personagem (trava 29): elenco junto ocupando
+  cerca de 85% a 90% da largura do quadro, personagem mais alto com cerca
+  de um terço da altura, margem pequena e visível dos lados. Personagem
+  pequeno ou distante reprova e regenera; o enquadramento total manda no
+  tamanho.
+- Trava 35 — imagem sempre em JPEG: imagem inicial, referências, folha de
+  expressões, último frame extraído e capa são salvos e entregues em JPEG
+  de alta qualidade (.jpg); outro formato devolvido pelo Muse é convertido
+  antes de apresentar, salvar ou usar como referência.
+- Pergunta 6 também pergunta o áudio: só sons, sem palavras (recomendado),
+  ou com fala — nesse caso, idioma perguntado e cada fala aprovada no
+  storyboard antes de gerar. Trava 8 ajustada para os dois modos.
+
 ## 1.1.3 — 2026-12-21
 
 - `SKILL.md` sem frontmatter: no Muse, nome e descrição ficam só no `skill.yaml`.

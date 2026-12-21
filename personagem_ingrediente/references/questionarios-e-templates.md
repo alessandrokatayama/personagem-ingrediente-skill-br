@@ -16,6 +16,7 @@ Prompts em inglês; questionários em português.
    **Final do vídeo:** autor do punchline orgulhoso e os outros horrorizados /
    todos riem juntos / todos bravos e depois riem
 6. **Idioma da legenda do post:** português / inglês / outro: ___
+   **Áudio:** só sons, sem palavras (recomendado) / com fala no idioma: ___
    **Duração:** 10s em 1 take / 20s em 2 takes (padrão) / 30s em 3 takes
    **Formato:** vertical 9:16 (padrão) / 1:1 / 16:9
 
@@ -47,13 +48,21 @@ eu proponho a combinação mais engraçada para o seu prato e você só aprova.
 escrita do post (título, texto e hashtags), não texto dentro do vídeo — o
 vídeo não tem texto na tela. Opções: português (público do Brasil), inglês
 (recomendado para alcance mundial no TikTok/Reels/Shorts) ou outro idioma —
-me diz qual. Se não tiver preferência, escreve "você escolhe". E o tamanho
+me diz qual. E o áudio: os personagens vão falar ou fazer só sons? Só sons
+(grunhidos, espirros, arrotos e efeitos de desenho, sem nenhuma palavra) é o
+recomendado, porque funciona em qualquer país. Se quiser fala, me diz em
+qual idioma — cada fala entra escrita no storyboard para você aprovar antes
+de gerar, nenhuma fala é inventada na geração. Se não tiver preferência,
+escreve "você escolhe". E o tamanho
 do vídeo: 10s em 1 take (até 3 personagens), 20s em 2 takes (até 4, padrão
 recomendado) ou 30s em 3 takes (até 5)? O formato recomendado é o vertical
 9:16, entregue em 1080x1920.
 
 ## B. Template — imagem inicial (grupo, start frame do vídeo)
 Apague os números que sobrarem: com 3 personagens, tire o 4 e o 5.
+Formato de entrega de toda imagem gerada: **JPEG de alta qualidade (.jpg)**
+(trava 35). Se o Muse devolver WebP, PNG ou outro formato, converter para
+JPEG antes de apresentar, salvar no pacote do elenco ou usar como referência.
 ```
 Vertical 9:16 image, photorealistic 3D stylized animated film still, cute
 anthropomorphic food characters with big bulging white eyes, tiny mouths, thin
@@ -65,8 +74,13 @@ characters, left to right: 1) [PERSONAGEM 1: formato, cor, textura, expressão];
 2) [PERSONAGEM 2]; 3) [PERSONAGEM 3]; 4) [PERSONAGEM 4];
 5) [PERSONAGEM 5]. All looking toward the
 empty [RECIPIENTE], centered composition, [RECIPIENTE] in the lower
-foreground, placed low so it never covers any character's feet, every character
-fully visible head to feet with margin on all four sides, no body part cropped
+foreground, placed low so it never covers any character's feet, characters
+large and prominent at the standard size: cast together about 85 to 90
+percent of the frame width, tallest character about one third of the frame
+height, heads around the upper middle of the frame, feet around 65 to 70
+percent of the frame height, only a small clear margin on each side, never
+small or distant characters, every character fully visible head to feet with
+margin on all four sides, no body part cropped
 by any edge, feet planted on the countertop with a contact shadow, whole cast in
 sharp focus, no reflection of characters, no food in the [RECIPIENTE] yet, no text, no captions, no watermark, no logo, no brand names, no humans,
 no human hands, no extra characters, no ingredient inside another character.
@@ -93,7 +107,10 @@ shallow depth of field. In the foreground the [RECIPIENTE]. Left to right:
 [DESCRIÇÕES LITERAIS DA BÍBLIA]. Keep every character exactly as in the
 reference: same shapes, faces and colors. Every character stays fully in
 frame for the whole take: nobody disappears, exits or is cropped, and no head,
-arm, hand, leg or foot ever leaves the frame. Feet stay on the countertop, whole
+arm, hand, leg or foot ever leaves the frame. Keep the characters at the
+standard large size of the start frame for the whole take, cast together
+about 85 to 90 percent of the frame width; the cast never shrinks or moves
+away from the camera. Feet stay on the countertop, whole
 cast in sharp focus, no reflection of characters. Strictly one character acts at a
 time; the others stay in place and only do the reactions written below. Silly cartoon
 humor for all ages.
@@ -104,9 +121,12 @@ LAST TAKE: [Y–Z s]: [PUNCHLINE — o último detalhe sai do personagem errado
 e atinge o prato e os outros]. [Z–fim, pelo menos 1 s]: every character back in
 its own place, holding [FINAL ESCOLHIDO NO QUESTIONÁRIO].
 
-Audio: no dialogue, no narration, no music. Only short cartoon non-verbal
-vocalizations of effort and shock synced to each action and reaction, plus the
-cartoon sound effects written above.
+Audio (sounds only, the default): no dialogue, no narration, no music. Only
+short cartoon non-verbal vocalizations of effort and shock synced to each
+action and reaction, plus the cartoon sound effects written above.
+Audio (only when the user chose speech in question 6): characters speak only
+these exact approved lines, in [IDIOMA DA FALA], and nothing else: [FALAS
+APROVADAS NO STORYBOARD]. No narration, no music, no other words.
 
 No on-screen text, no captions, no watermark, no logo, no brand names.
 ```

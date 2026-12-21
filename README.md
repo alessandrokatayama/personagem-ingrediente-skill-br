@@ -12,11 +12,13 @@ convertido do 720p que o Muse gera.
 A skill conduz o método por questionário, monta a ficha do elenco e o
 storyboard, gera a imagem inicial para aprovação, salva o pacote de elenco,
 gera o vídeo take a take encadeado pelo último frame exato e entrega legenda,
-título e hashtags. São **34 travas** de consistência — incluindo a checagem de
+título e hashtags. São **35 travas** de consistência — incluindo a checagem de
 personagens antes de gerar e novamente antes de apresentar qualquer imagem ou
 vídeo, o enquadramento total (ninguém sai de cena, nenhuma parte do corpo fora
 do quadro), reflexo/contato/foco, loop limpo, ingrediente restrito,
-plano B de geração e geração só no Muse.
+plano B de geração, geração só no Muse, tamanho padrão grande dos
+personagens (elenco ocupando 85% a 90% da largura do quadro) e imagem
+sempre entregue em JPEG.
 
 ## Instalação em uma linha
 
@@ -47,7 +49,7 @@ Quero criar meus personagens-ingrediente.
 
 O Muse começa pelo questionário: prato e país, elenco de 3 a 5 ingredientes,
 vítima e punchline, cenário e utensílios, nível de nojo, ação de cada
-personagem e final do vídeo, idioma da legenda e tamanho do vídeo. Nenhuma imagem ou vídeo é
+personagem e final do vídeo, idioma da legenda, fala ou só sons e tamanho do vídeo. Nenhuma imagem ou vídeo é
 gerado antes da aprovação da ficha do elenco e do storyboard.
 
 ## Estrutura
@@ -55,7 +57,7 @@ gerado antes da aprovação da ficha do elenco e do storyboard.
 - `personagem_ingrediente/skill.yaml` — nome, título e descrição da skill.
 - `personagem_ingrediente/SKILL.md` — instruções completas do método.
 - `personagem_ingrediente/references/` — questionários, templates,
-  consistência, storyboard e as 34 travas.
+  consistência, storyboard e as 35 travas.
 - `personagem_ingrediente/README-instalacao.md` — instalação manual.
 
 ## Avisos

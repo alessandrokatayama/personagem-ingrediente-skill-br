@@ -28,7 +28,7 @@ nova. Seus pacotes de elenco ficam em outra pasta e não devem ser apagados.
 - `SKILL.md` — as instruções do método que o Muse segue.
 - `references/questionarios-e-templates.md` — questionários, templates de prompt,
   frases de ação e exemplo preenchido.
-- `references/consistencia-e-storyboard.md` — as 34 travas, bíblia do personagem,
+- `references/consistencia-e-storyboard.md` — as 35 travas, bíblia do personagem,
   prompt de imagem consistente, storyboard, estado de continuidade e encadeamento
   dos takes pelo último frame.
 
