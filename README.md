@@ -23,11 +23,19 @@ plano B de geração e geração só no Muse.
 Cole esta frase no seu Muse:
 
 ```text
-Instale no meu Muse a skill pública personagem_ingrediente do repositório https://github.com/alessandrokatayama/personagem-ingrediente-skill-br : clone o repositório, copie a pasta personagem_ingrediente para ~/workspace/custom-skills/, confirme que skill.yaml e SKILL.md estão lá, não execute nenhum script, e depois comece me fazendo as perguntas do método para criar meus personagens.
+Instale no meu Muse a skill pública personagem_ingrediente do repositório https://github.com/alessandrokatayama/personagem-ingrediente-skill-br : clone o repositório em uma pasta temporária e copie a pasta personagem_ingrediente inteira para ~/workspace/custom-skills/personagem_ingrediente/. Se já houver uma versão antiga nesse lugar, substitua só os arquivos da skill e não mexa nos meus pacotes de elenco. Confirme que skill.yaml, SKILL.md e os dois arquivos da pasta references estão lá e me diga a versão instalada. Não execute nenhum script. Depois leia o SKILL.md e as duas referências e comece me fazendo as perguntas do método para criar meus personagens.
 ```
 
 Quem baixa, copia e instala é o Muse. A skill não contém scripts executáveis:
 são apenas `skill.yaml`, `SKILL.md` e referências em markdown.
+
+**Para conferir:** abra uma conversa nova e pergunte "Você tem a skill
+personagem_ingrediente? Qual é a versão?". Se o Muse não encontrar, peça para ele
+verificar se o `SKILL.md` está em
+`~/workspace/custom-skills/personagem_ingrediente/SKILL.md`, sem uma pasta a mais no
+caminho.
+
+**Para atualizar:** cole a mesma frase de novo e abra uma conversa nova.
 
 ## Como usar
 

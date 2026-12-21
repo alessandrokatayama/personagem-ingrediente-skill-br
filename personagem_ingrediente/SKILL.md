@@ -1,8 +1,3 @@
----
-name: personagem_ingrediente
-description: "Create in Muse original anthropomorphic ingredient characters from dishes of any country and funny gross-out assembly videos with them, guided by a questionnaire, fixed camera and lens, start frame approval and take by take video generation, when the user wants food characters or engaging funny food videos."
----
-
 # Personagem-Ingrediente
 
 Talk to the user in the user's own language. For Brazilian users, ask the questionnaire, write cast sheets, storyboards and checks in Portuguese. Keep generation prompts in English, because Muse follows them well and the templates are written in it.

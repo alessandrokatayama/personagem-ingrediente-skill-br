@@ -15,9 +15,13 @@ Todas as imagens e todos os vídeos são criados exclusivamente pelo Muse.
 2. Envie a pasta `personagem_ingrediente` para o seu Muse e peça:
    "Instale esta skill para mim."
    Ou copie a pasta para `~/workspace/custom-skills/personagem_ingrediente/`
-   no ambiente do seu Muse, mantendo `skill.yaml` e `SKILL.md` dentro dela.
+   no ambiente do seu Muse, mantendo `skill.yaml`, `SKILL.md` e a pasta `references` dentro dela.
 3. Abra uma conversa nova e peça: "Quero criar meus personagens-ingrediente."
    O Muse deve começar fazendo as perguntas do método.
+
+## Como atualizar
+Baixe a versão nova, substitua a pasta `personagem_ingrediente` e abra uma conversa
+nova. Seus pacotes de elenco ficam em outra pasta e não devem ser apagados.
 
 ## Estrutura
 - `skill.yaml` — nome, título e descrição que fazem o Muse reconhecer quando usar.
