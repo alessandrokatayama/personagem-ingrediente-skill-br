@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.0 — 2026-12-22
+
+- Nova versão para Claude e ChatGPT, só de prompts: a skill nunca gera imagem
+  ou vídeo. A primeira pergunta é em qual modelo o usuário vai gerar as imagens
+  e os vídeos (Flow, Kling, o próprio Muse ou outro), e os prompts seguem os
+  limites desse modelo. O usuário devolve cada resultado para conferência.
+- Novo `references/geradores.md` com os limites de Flow, Kling e Muse em
+  dezembro de 2026 e as perguntas para outro modelo.
+- Fonte única em `fonte/` e script `ferramentas/gerar_pacotes.py`, que gera a
+  versão do Muse e a do Claude/ChatGPT, com o ZIP pronto para enviar.
+- Versão do Muse sem mudança de método. Correção: o último frame extraído é
+  salvo em `.jpg`, como manda a trava 35 (antes dizia `.png`).
+
 ## 1.1.5 — 2026-12-21
 
 - Correção da ação pelas costas: o personagem fica no próprio lugar, vira

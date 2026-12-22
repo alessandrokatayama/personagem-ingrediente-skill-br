@@ -1,13 +1,25 @@
 # personagem-ingrediente-skill-br
 
-Skill para o **Muse** (Meta) do **Geninho da IA** que cria personagens-ingrediente
+Skill do **Geninho da IA** para **Muse, Claude e ChatGPT** que cria personagens-ingrediente
 originais de pratos de qualquer país e vídeos curtos engraçados em que eles
 montam o prato vomitando, expelindo, arrotando, peidando, espirrando, suando ou
 derretendo os próprios ingredientes.
 
-**Todas as imagens e todos os vídeos são criados exclusivamente pelo Muse.** A
-skill não usa nem sugere outro gerador. O vídeo vertical é entregue em 1080x1920,
-convertido do 720p que o Muse gera.
+## Qual versão usar?
+
+| Onde você usa | Versão | O que ela faz |
+|---|---|---|
+| Muse | `personagem_ingrediente/` | Gera as imagens e os vídeos dentro do próprio Muse |
+| Claude | `pacotes/personagem-ingrediente-claude-chatgpt.zip` | Escreve os prompts; você gera no modelo que escolher |
+| ChatGPT | o mesmo ZIP do Claude | Escreve os prompts; você gera no modelo que escolher |
+
+**No Muse**, todas as imagens e todos os vídeos são criados exclusivamente pelo
+Muse. O vídeo vertical é entregue em 1080x1920, convertido do 720p que o Muse gera.
+
+**No Claude e no ChatGPT**, a skill não gera imagem nem vídeo. A primeira
+pergunta é em qual modelo vamos gerar as imagens e os vídeos: Flow, Kling, o
+próprio Muse ou outro. Ela escreve cada prompt pronto para copiar, ajustado aos
+limites desse modelo, e confere a imagem ou o vídeo que você devolver.
 
 A skill conduz o método por questionário, monta a ficha do elenco e o
 storyboard, gera a imagem inicial para aprovação, salva o pacote de elenco,
@@ -20,7 +32,7 @@ plano B de geração, geração só no Muse, tamanho padrão grande dos
 personagens (elenco ocupando 85% a 90% da largura do quadro) e imagem
 sempre entregue em JPEG.
 
-## Instalação em uma linha
+## Instalação no Muse
 
 Cole esta frase no seu Muse:
 
@@ -39,6 +51,22 @@ caminho.
 
 **Para atualizar:** cole a mesma frase de novo e abra uma conversa nova.
 
+## Instalação no Claude
+
+1. Baixe o arquivo
+   [`personagem-ingrediente-claude-chatgpt.zip`](pacotes/personagem-ingrediente-claude-chatgpt.zip).
+   Não descompacte.
+2. No Claude, envie o ZIP na área de Skills das configurações e ative a skill.
+   É preciso ter a execução de código ligada.
+3. Abra uma conversa nova e peça: "Quero criar meus personagens-ingrediente."
+
+## Instalação no ChatGPT
+
+Envie o mesmo ZIP na área de Skills do ChatGPT e ative a skill. Em dezembro de
+2026, as Skills nativas estavam em beta nos planos de empresa (workspace), e
+usuários dos planos Plus e Pro relatavam não ter o recurso. Se o seu plano não
+mostrar Skills, ainda não há uma forma oficial de instalar.
+
 ## Como usar
 
 Depois de instalada, peça algo como:
@@ -47,23 +75,39 @@ Depois de instalada, peça algo como:
 Quero criar meus personagens-ingrediente.
 ```
 
-O Muse começa pelo questionário: prato e país, elenco de 3 a 5 ingredientes,
+A skill começa pelo questionário (no Claude e no ChatGPT, depois de perguntar o modelo gerador): prato e país, elenco de 3 a 5 ingredientes,
 vítima e punchline, cenário e utensílios, nível de nojo, ação de cada
 personagem e final do vídeo, idioma da legenda, fala ou só sons e tamanho do vídeo. Nenhuma imagem ou vídeo é
 gerado antes da aprovação da ficha do elenco e do storyboard.
 
 ## Estrutura
 
-- `personagem_ingrediente/skill.yaml` — nome, título e descrição da skill.
-- `personagem_ingrediente/SKILL.md` — instruções completas do método.
-- `personagem_ingrediente/references/` — questionários, templates,
-  consistência, storyboard e as 35 travas.
-- `personagem_ingrediente/README-instalacao.md` — instalação manual.
+- `personagem_ingrediente/` — versão do Muse (`skill.yaml`, `SKILL.md`,
+  referências e instalação manual).
+- `pacotes/claude-chatgpt/personagem-ingrediente/` — versão do Claude e do
+  ChatGPT, com o perfil de cada gerador em `references/geradores.md`.
+- `pacotes/personagem-ingrediente-claude-chatgpt.zip` — a mesma versão, pronta
+  para enviar.
+- `fonte/` — a fonte única das duas versões.
+- `ferramentas/gerar_pacotes.py` — gera as duas versões a partir da fonte.
+
+### Para quem edita a skill
+
+Edite **só a pasta `fonte/`** e depois rode:
+
+```bash
+python3 ferramentas/gerar_pacotes.py
+python3 ferramentas/gerar_pacotes.py --check
+```
+
+As pastas das versões e o ZIP são gerados pelo script. Não edite essas pastas à
+mão, senão a próxima geração apaga a mudança. A explicação das marcações está no
+começo do script.
 
 ## Avisos
 
 Produto educacional independente do Geninho da IA, sem afiliação ou endosso da
-Meta ou do Muse. O método não garante seguidores, visualizações ou renda.
+Meta, do Muse, da Anthropic, da OpenAI, do Google ou da Kling. O método não garante seguidores, visualizações ou renda.
 Limites de geração seguem o plano e as regras de cada plataforma. Divulgue
 conteúdo gerado por IA ao postar, conforme as políticas de cada rede.
 
