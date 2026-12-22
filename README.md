@@ -53,19 +53,44 @@ caminho.
 
 ## Instalação no Claude
 
-1. Baixe o arquivo
-   [`personagem-ingrediente-claude-chatgpt.zip`](pacotes/personagem-ingrediente-claude-chatgpt.zip).
-   Não descompacte.
-2. No Claude, envie o ZIP na área de Skills das configurações e ative a skill.
-   É preciso ter a execução de código ligada.
+**Pelo ZIP (recomendado):**
+
+1. Baixe o arquivo [`personagem-ingrediente-claude-chatgpt.zip`](https://github.com/alessandrokatayama/personagem-ingrediente-skill-br/raw/main/pacotes/personagem-ingrediente-claude-chatgpt.zip). Não
+   descompacte.
+2. No Claude, abra [suas skills](https://claude.ai/customize/skills), envie o ZIP
+   e ative a skill. É preciso ter a execução de código ligada.
 3. Abra uma conversa nova e peça: "Quero criar meus personagens-ingrediente."
+
+**Pelo prompt:** cole esta frase em uma conversa nova do Claude e salve a skill
+que ele entregar.
+
+```text
+Instale no meu Claude a skill pública personagem-ingrediente, copiando os arquivos sem mudar nenhuma palavra. Leia estes 4 arquivos: https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/SKILL.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/questionarios-e-templates.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/consistencia-e-storyboard.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/geradores.md . Monte a skill com o nome personagem-ingrediente: o SKILL.md na raiz e os outros 3 arquivos dentro da pasta references, exatamente como estão. Não resuma, não traduza, não reescreva e não junte arquivos. Se não conseguir ler algum arquivo inteiro, pare e me avise em vez de completar por conta própria. No fim, me diga a versão que está no SKILL.md e me entregue a skill para eu salvar.
+```
 
 ## Instalação no ChatGPT
 
-Envie o mesmo ZIP na área de Skills do ChatGPT e ative a skill. Em dezembro de
-2026, as Skills nativas estavam em beta nos planos de empresa (workspace), e
-usuários dos planos Plus e Pro relatavam não ter o recurso. Se o seu plano não
-mostrar Skills, ainda não há uma forma oficial de instalar.
+As Skills do ChatGPT estão nos planos Business, Enterprise, Healthcare e Edu,
+conforme a liberação do administrador do workspace. Nos planos Plus e Pro ainda
+não há como instalar.
+
+**Pelo ZIP (recomendado):** baixe o mesmo
+[`personagem-ingrediente-claude-chatgpt.zip`](https://github.com/alessandrokatayama/personagem-ingrediente-skill-br/raw/main/pacotes/personagem-ingrediente-claude-chatgpt.zip) e, no ChatGPT, vá em
+**Skills › Create › Upload from your computer**.
+
+**Pelo prompt:** cole esta frase em uma conversa nova do ChatGPT e clique em
+instalar quando ele oferecer.
+
+```text
+Instale no meu ChatGPT a skill pública personagem-ingrediente, copiando os arquivos sem mudar nenhuma palavra. Leia estes 4 arquivos: https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/SKILL.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/questionarios-e-templates.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/consistencia-e-storyboard.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/geradores.md . Monte a skill com o nome personagem-ingrediente: o SKILL.md na raiz e os outros 3 arquivos dentro da pasta references, exatamente como estão. Não resuma, não traduza, não reescreva e não junte arquivos. Se não conseguir ler algum arquivo inteiro, pare e me avise em vez de completar por conta própria. No fim, me diga a versão que está no SKILL.md e me entregue a skill para eu salvar.
+```
+
+**Para conferir (Claude e ChatGPT):** abra uma conversa nova e pergunte "Você tem
+a skill personagem-ingrediente? Qual é a versão?". A primeira pergunta do método
+deve ser em qual modelo vamos gerar as imagens e os vídeos.
+
+**Para atualizar:** baixe o ZIP novo e substitua a skill, ou cole a frase de novo.
+O prompt copia os arquivos da versão publicada na `main`.
 
 ## Como usar
 
