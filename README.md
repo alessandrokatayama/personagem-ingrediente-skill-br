@@ -1,13 +1,25 @@
 # personagem-ingrediente-skill-br
 
-Skill para o **Muse** (Meta) do **Geninho da IA** que cria personagens-ingrediente
+Skill do **Geninho da IA** para **Muse, Claude e ChatGPT** que cria personagens-ingrediente
 originais de pratos de qualquer país e vídeos curtos engraçados em que eles
 montam o prato vomitando, expelindo, arrotando, peidando, espirrando, suando ou
 derretendo os próprios ingredientes.
 
-**Todas as imagens e todos os vídeos são criados exclusivamente pelo Muse.** A
-skill não usa nem sugere outro gerador. O vídeo vertical é entregue em 1080x1920,
-convertido do 720p que o Muse gera.
+## Qual versão usar?
+
+| Onde você usa | Versão | O que ela faz |
+|---|---|---|
+| Muse | `personagem_ingrediente/` | Gera as imagens e os vídeos dentro do próprio Muse |
+| Claude | `pacotes/personagem-ingrediente-claude-chatgpt.zip` | Escreve os prompts; você gera no modelo que escolher |
+| ChatGPT | o mesmo ZIP do Claude | Escreve os prompts; você gera no modelo que escolher |
+
+**No Muse**, todas as imagens e todos os vídeos são criados exclusivamente pelo
+Muse. O vídeo vertical é entregue em 1080x1920, convertido do 720p que o Muse gera.
+
+**No Claude e no ChatGPT**, a skill não gera imagem nem vídeo. A primeira
+pergunta é em qual modelo vamos gerar as imagens e os vídeos: Flow, Kling, o
+próprio Muse ou outro. Ela escreve cada prompt pronto para copiar, ajustado aos
+limites desse modelo, e confere a imagem ou o vídeo que você devolver.
 
 A skill conduz o método por questionário, monta a ficha do elenco e o
 storyboard, gera a imagem inicial para aprovação, salva o pacote de elenco,
@@ -20,7 +32,7 @@ plano B de geração, geração só no Muse, tamanho padrão grande dos
 personagens (elenco ocupando 85% a 90% da largura do quadro) e imagem
 sempre entregue em JPEG.
 
-## Instalação em uma linha
+## Instalação no Muse
 
 Cole esta frase no seu Muse:
 
@@ -39,6 +51,47 @@ caminho.
 
 **Para atualizar:** cole a mesma frase de novo e abra uma conversa nova.
 
+## Instalação no Claude
+
+**Pelo ZIP (recomendado):**
+
+1. Baixe o arquivo [`personagem-ingrediente-claude-chatgpt.zip`](https://github.com/alessandrokatayama/personagem-ingrediente-skill-br/raw/main/pacotes/personagem-ingrediente-claude-chatgpt.zip). Não
+   descompacte.
+2. No Claude, abra [suas skills](https://claude.ai/customize/skills), envie o ZIP
+   e ative a skill. É preciso ter a execução de código ligada.
+3. Abra uma conversa nova e peça: "Quero criar meus personagens-ingrediente."
+
+**Pelo prompt:** cole esta frase em uma conversa nova do Claude e salve a skill
+que ele entregar.
+
+```text
+Instale no meu Claude a skill pública personagem-ingrediente, copiando os arquivos sem mudar nenhuma palavra. Leia estes 4 arquivos: https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/SKILL.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/questionarios-e-templates.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/consistencia-e-storyboard.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/geradores.md . Monte a skill com o nome personagem-ingrediente: o SKILL.md na raiz e os outros 3 arquivos dentro da pasta references, exatamente como estão. Não resuma, não traduza, não reescreva e não junte arquivos. Se não conseguir ler algum arquivo inteiro, pare e me avise em vez de completar por conta própria. No fim, me diga a versão que está no SKILL.md e me entregue a skill para eu salvar.
+```
+
+## Instalação no ChatGPT
+
+As Skills do ChatGPT estão nos planos Business, Enterprise, Healthcare e Edu,
+conforme a liberação do administrador do workspace. Nos planos Plus e Pro ainda
+não há como instalar.
+
+**Pelo ZIP (recomendado):** baixe o mesmo
+[`personagem-ingrediente-claude-chatgpt.zip`](https://github.com/alessandrokatayama/personagem-ingrediente-skill-br/raw/main/pacotes/personagem-ingrediente-claude-chatgpt.zip) e, no ChatGPT, vá em
+**Skills › Create › Upload from your computer**.
+
+**Pelo prompt:** cole esta frase em uma conversa nova do ChatGPT e clique em
+instalar quando ele oferecer.
+
+```text
+Instale no meu ChatGPT a skill pública personagem-ingrediente, copiando os arquivos sem mudar nenhuma palavra. Leia estes 4 arquivos: https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/SKILL.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/questionarios-e-templates.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/consistencia-e-storyboard.md https://raw.githubusercontent.com/alessandrokatayama/personagem-ingrediente-skill-br/main/pacotes/claude-chatgpt/personagem-ingrediente/references/geradores.md . Monte a skill com o nome personagem-ingrediente: o SKILL.md na raiz e os outros 3 arquivos dentro da pasta references, exatamente como estão. Não resuma, não traduza, não reescreva e não junte arquivos. Se não conseguir ler algum arquivo inteiro, pare e me avise em vez de completar por conta própria. No fim, me diga a versão que está no SKILL.md e me entregue a skill para eu salvar.
+```
+
+**Para conferir (Claude e ChatGPT):** abra uma conversa nova e pergunte "Você tem
+a skill personagem-ingrediente? Qual é a versão?". A primeira pergunta do método
+deve ser em qual modelo vamos gerar as imagens e os vídeos.
+
+**Para atualizar:** baixe o ZIP novo e substitua a skill, ou cole a frase de novo.
+O prompt copia os arquivos da versão publicada na `main`.
+
 ## Como usar
 
 Depois de instalada, peça algo como:
@@ -47,23 +100,39 @@ Depois de instalada, peça algo como:
 Quero criar meus personagens-ingrediente.
 ```
 
-O Muse começa pelo questionário: prato e país, elenco de 3 a 5 ingredientes,
+A skill começa pelo questionário (no Claude e no ChatGPT, depois de perguntar o modelo gerador): prato e país, elenco de 3 a 5 ingredientes,
 vítima e punchline, cenário e utensílios, nível de nojo, ação de cada
 personagem e final do vídeo, idioma da legenda, fala ou só sons e tamanho do vídeo. Nenhuma imagem ou vídeo é
 gerado antes da aprovação da ficha do elenco e do storyboard.
 
 ## Estrutura
 
-- `personagem_ingrediente/skill.yaml` — nome, título e descrição da skill.
-- `personagem_ingrediente/SKILL.md` — instruções completas do método.
-- `personagem_ingrediente/references/` — questionários, templates,
-  consistência, storyboard e as 35 travas.
-- `personagem_ingrediente/README-instalacao.md` — instalação manual.
+- `personagem_ingrediente/` — versão do Muse (`skill.yaml`, `SKILL.md`,
+  referências e instalação manual).
+- `pacotes/claude-chatgpt/personagem-ingrediente/` — versão do Claude e do
+  ChatGPT, com o perfil de cada gerador em `references/geradores.md`.
+- `pacotes/personagem-ingrediente-claude-chatgpt.zip` — a mesma versão, pronta
+  para enviar.
+- `fonte/` — a fonte única das duas versões.
+- `ferramentas/gerar_pacotes.py` — gera as duas versões a partir da fonte.
+
+### Para quem edita a skill
+
+Edite **só a pasta `fonte/`** e depois rode:
+
+```bash
+python3 ferramentas/gerar_pacotes.py
+python3 ferramentas/gerar_pacotes.py --check
+```
+
+As pastas das versões e o ZIP são gerados pelo script. Não edite essas pastas à
+mão, senão a próxima geração apaga a mudança. A explicação das marcações está no
+começo do script.
 
 ## Avisos
 
 Produto educacional independente do Geninho da IA, sem afiliação ou endosso da
-Meta ou do Muse. O método não garante seguidores, visualizações ou renda.
+Meta, do Muse, da Anthropic, da OpenAI, do Google ou da Kling. O método não garante seguidores, visualizações ou renda.
 Limites de geração seguem o plano e as regras de cada plataforma. Divulgue
 conteúdo gerado por IA ao postar, conforme as políticas de cada rede.
 

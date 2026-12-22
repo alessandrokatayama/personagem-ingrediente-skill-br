@@ -254,7 +254,7 @@ e termina orgulhoso com os demais cobertos de batata palha.
 1. Gerar o take 1 a partir do start frame aprovado.
 2. Mostrar o take 1 e aguardar aprovação do usuário.
 3. Aprovado: extrair um print do **último frame exato** do take 1, salvar como
-   `[prato]-take1-ultimo-frame.png` e mostrar ao usuário.
+   `[prato]-take1-ultimo-frame.jpg` e mostrar ao usuário.
 4. Gerar o take 2 no Muse, continuando o clipe aprovado a partir do frame final
    quando o Muse oferecer, ou usando essa imagem como referência, com a instrução de que o primeiro
    frame deve ser idêntico à referência: mesmos personagens, posições,
