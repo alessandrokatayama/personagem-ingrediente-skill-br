@@ -24,7 +24,7 @@ Read [geradores.md](references/geradores.md) only when Muse blocks video generat
 
 ## When Muse blocks video generation
 
-- Recognize the video lock by what Muse answers, not by an exact sentence. It is a lock when Muse denies a video generation and states a waiting period (such as 7 days), a daily or weekly video limit, a date to try again, or that video generation is unavailable for this account. A single technical failure or a content refusal is not a lock: follow lock 33 and "Write prompts that Muse accepts" for those.
+- Recognize the video lock first by this exact Muse message: "Your video limit for the last 7 days has been reached. Please try again later." Treat it as the lock even when it comes in another language, such as "Seu limite de vídeos dos últimos 7 dias foi atingido. Tente novamente mais tarde." If Muse changes the wording, recognize the lock by its meaning: it is a lock when Muse denies a video generation and states a waiting period (such as 7 days), a daily or weekly video limit, a date to try again, or that video generation is unavailable for this account. A single technical failure or a content refusal is not a lock: follow lock 33 and "Write prompts that Muse accepts" for those.
 
 - When the lock appears, stop generating video at once. Never resend the video request, never try to get around the lock, and keep every approved image, frame, prompt and storyboard.
 
@@ -34,7 +34,7 @@ Read [geradores.md](references/geradores.md) only when Muse blocks video generat
 
 - Deliver one prompt per take, ready to copy in its own code block, headed by the app, the settings (9:16, duration, resolution) and the image file to attach. The user generates in the app and sends the video back; check it against the locks before writing the next take.
 
-- Keep the approved storyboard, cast and timing unchanged. Tell the user that they can return to Muse when the lock ends.
+- Keep the approved storyboard, cast and timing unchanged. Tell the user that the limit counts the last 7 days, so Muse frees video generation again little by little, with no fixed date, and that they can return to Muse then.
 
 ## The 35 hard locks that never break
 

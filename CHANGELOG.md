@@ -7,6 +7,9 @@
   "Já que o Muse está bloqueando a criação de vídeos, em qual app deseja criar?
   Eu gero o prompt correto." Depois escreve os prompts dos vídeos para o app
   escolhido (Flow, Kling ou outro). As imagens continuam vindo do Muse.
+  O sinal principal é a mensagem exata do Muse: "Your video limit for the last
+  7 days has been reached. Please try again later."; se o texto mudar, a skill
+  reconhece o bloqueio pelo sentido.
 - Nova seção "Keep every prompt literal" nas duas versões: roteiro simples e
   direto, só com elementos aprovados, checagem de cada objeto do prompt e
   "Nothing else is in the scene." no fim da cena.
