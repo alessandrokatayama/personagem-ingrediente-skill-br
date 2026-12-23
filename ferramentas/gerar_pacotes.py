@@ -38,6 +38,7 @@ ALVOS = {
             "README-instalacao.md",
             "references/consistencia-e-storyboard.md",
             "references/questionarios-e-templates.md",
+            "references/geradores.md",
         ],
         "ger": "Muse",
         "zip": None,

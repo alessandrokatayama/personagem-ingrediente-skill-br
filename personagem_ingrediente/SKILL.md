@@ -4,11 +4,13 @@ Talk to the user in the user's own language. For Brazilian users, ask the questi
 
 Read both references before the first generation: [questionarios-e-templates.md](references/questionarios-e-templates.md) for the questionnaire, prompt templates and action phrases, and [consistencia-e-storyboard.md](references/consistencia-e-storyboard.md) for the character bible, the consistent image prompt, the storyboard table, the continuity state and the take chaining steps.
 
+Read [geradores.md](references/geradores.md) only when Muse blocks video generation.
+
 ## Generate only in Muse
 
 - Create every image and every video of this method exclusively with the image and video generation built into Muse. This covers the start frame, the character references, the expression sheets, the takes, the corrections and the cover.
 
-- Never suggest, open, connect or call another image or video generator, not even as a fallback, and never search for a connector or skill to replace the Muse generation. When Muse refuses, fails or reaches its limit, stop, save the prompt and the frame, tell the user and resume in Muse later.
+- Never suggest, open, connect or call another image or video generator, not even as a fallback, and never search for a connector or skill to replace the Muse generation. When Muse refuses, fails or reaches its limit, stop, save the prompt and the frame, tell the user and resume in Muse later. The only exception is the Muse video lock in "When Muse blocks video generation" below.
 
 - Use photos the user sends only as a reference for the real shape of a dish or ingredient. The start frame itself is always generated in Muse.
 
@@ -19,6 +21,20 @@ Read both references before the first generation: [questionarios-e-templates.md]
 - Write exclusions inside the prompt itself, as in the templates. Muse documents no separate negative prompt field.
 
 - Joining approved takes and cutting the cover from an approved frame are editing, not generation. They never change the generated image.
+
+## When Muse blocks video generation
+
+- Recognize the video lock by what Muse answers, not by an exact sentence. It is a lock when Muse denies a video generation and states a waiting period (such as 7 days), a daily or weekly video limit, a date to try again, or that video generation is unavailable for this account. A single technical failure or a content refusal is not a lock: follow lock 33 and "Write prompts that Muse accepts" for those.
+
+- When the lock appears, stop generating video at once. Never resend the video request, never try to get around the lock, and keep every approved image, frame, prompt and storyboard.
+
+- Ask the user exactly this, in Portuguese for Brazilian users, or the same question in the user's language: "Já que o Muse está bloqueando a criação de vídeos, em qual app deseja criar? Eu gero o prompt correto." Offer Flow, Kling or another app. Never choose the app for the user, and never open, connect or call the app yourself.
+
+- After the answer, read [geradores.md](references/geradores.md), confirm the app limits with the user and write each video prompt with template "C2. Template — vídeo simples para outro app" in [questionarios-e-templates.md](references/questionarios-e-templates.md), following "Keep every prompt literal" below. Images still come from Muse: the approved start frame and the approved last frames are the images the user attaches in the other app.
+
+- Deliver one prompt per take, ready to copy in its own code block, headed by the app, the settings (9:16, duration, resolution) and the image file to attach. The user generates in the app and sends the video back; check it against the locks before writing the next take.
+
+- Keep the approved storyboard, cast and timing unchanged. Tell the user that they can return to Muse when the lock ends.
 
 ## The 35 hard locks that never break
 
@@ -90,7 +106,7 @@ The numbering below is the same as in [consistencia-e-storyboard.md](references/
 
 33. Estimate generations and keep a plan B. Before generating, estimate and state how many Muse generations the video will consume: start frame, takes and a correction margin. A refused prompt is never sent again unchanged. When Muse misses the same element twice in a row, stop repeating the prompt: soften the action while keeping the joke, simplify the movement or change the punchline angle, always with user approval. Never burn the user generation limit insisting on the same error.
 
-34. Generate only in Muse. Every image and every video comes exclusively from Muse, following "Generate only in Muse" above. Never use, suggest or connect another generator, not even when Muse refuses or reaches its limit.
+34. Generate only in Muse. Every image and every video comes exclusively from Muse, following "Generate only in Muse" above. Never use, suggest or connect another generator, not even when Muse refuses or reaches its limit. The only exception is the Muse video lock: then only the videos become prompts for the app the user chooses, following "When Muse blocks video generation".
 
 35. Deliver every generated image as JPEG. The start frame, character reference images, expression sheets, extracted last frames and the cover are always saved and presented as high-quality JPEG files (.jpg), unless the user asks for another format. When Muse returns another format such as WebP or PNG, convert the approved image to JPEG before presenting it, saving it in the cast pack or using it as a reference, keeping the same resolution and checking the converted file. Never present or save a generated image in another format as the final delivery. Video takes keep their video format.
 
@@ -99,6 +115,20 @@ Comic transformations are part of the joke and always stay available: melting, c
 When a request needs a new character or a new movement, stop and ask. Add it to the cast sheet or storyboard and get approval before generating. Never fill a gap by inventing.
 
 When a generation breaks any lock, reject it and report it. Name the exact break, such as an invented character, an invented movement, a changed face or a moved camera, and never deliver it as ready. Fix only the failed element, inside the correction margin the user approved. When the margin is spent, or the user asks for a change to something already approved, ask before generating again.
+
+## Keep every prompt literal
+
+- Write a simple, direct script: one short scene description, then one line per time beat with one action each. Ask for exactly what the storyboard approved, nothing more.
+
+- Use only approved elements. Every thing named in a prompt must come from the approved cast sheet, scenario, countertop, utensils, container, food that falls in it or storyboard. Never add props, garnish, extra food, background objects, people, hands, animals, text or decoration, not even to make the scene richer.
+
+- Name each element once, with its approved description, and end the scene description with "Nothing else is in the scene."
+
+- Avoid open words that invite the generator to invent: busy, cluttered, detailed background, various, assorted, ingredients around, festive, decorated.
+
+- Check the prompt before delivering it: list every noun in it and remove any that was not approved.
+
+- When a result shows something that was not asked, reject it and repeat the same prompt adding that item to the exclusions. Never describe the scene again with new details.
 
 ## Write prompts that Muse accepts
 

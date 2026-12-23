@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.3.0 — 2026-12-23
+
+- Muse: quando o Muse bloquear a geração de vídeos (prazo de espera, como 7
+  dias, limite de vídeos ou data para tentar de novo), a skill para e pergunta:
+  "Já que o Muse está bloqueando a criação de vídeos, em qual app deseja criar?
+  Eu gero o prompt correto." Depois escreve os prompts dos vídeos para o app
+  escolhido (Flow, Kling ou outro). As imagens continuam vindo do Muse.
+- Nova seção "Keep every prompt literal" nas duas versões: roteiro simples e
+  direto, só com elementos aprovados, checagem de cada objeto do prompt e
+  "Nothing else is in the scene." no fim da cena.
+- Novo template C2, de vídeo simples para outro app.
+- `geradores.md` passa a fazer parte também da versão do Muse.
+
 ## 1.2.0 — 2026-12-22
 
 - Nova versão para Claude e ChatGPT, só de prompts: a skill nunca gera imagem
