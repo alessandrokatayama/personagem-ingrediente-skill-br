@@ -4,7 +4,7 @@ description: "Write ready-to-copy image and video prompts, for the generator the
 license: CC-BY-NC-4.0
 metadata:
   author: "Alessandro Katayama"
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Personagem-Ingrediente
@@ -23,7 +23,7 @@ Read [geradores.md](references/geradores.md) as soon as the user names the gener
 
 - Read the profile of the chosen generator in [geradores.md](references/geradores.md) and confirm its current limits with the user before planning, because these tools change often: take length, resolution, video format, start image, start and end frames, continuing a clip, reference images, negative prompt field and sound. For another generator, ask these same items and record the answers in the cast sheet. Plan every take within the confirmed limits.
 
-- Deliver every prompt ready to copy, in its own code block, headed by the step (start frame, take 1, take 2, correction), the tool, the settings to pick (format, duration, resolution) and the images the user must attach as reference. Write the exclusions in the negative prompt field when the generator has one, and inside the prompt when it does not.
+- Deliver every prompt ready to copy, in its own code block, using template "C2. Template — vídeo simples para outro app" for videos in any app other than Muse, headed by the step (start frame, take 1, take 2, correction), the tool, the settings to pick (format, duration, resolution) and the images the user must attach as reference. Write the exclusions in the negative prompt field when the generator has one, and inside the prompt when it does not.
 
 - Check everything the user sends back. Ask for each generated image and run the character check on it before moving on. For a video, ask for the file when this platform accepts video; when it does not, ask for screenshots of the first frame, each approved action, the punchline and the last frame. Say what you could and could not see, and never call a take approved without seeing it.
 
@@ -112,6 +112,20 @@ Comic transformations are part of the joke and always stay available: melting, c
 When a request needs a new character or a new movement, stop and ask. Add it to the cast sheet or storyboard and get approval before generating. Never fill a gap by inventing.
 
 When a generation breaks any lock, reject it and report it. Name the exact break, such as an invented character, an invented movement, a changed face or a moved camera, and never deliver it as ready. Fix only the failed element, inside the correction margin the user approved. When the margin is spent, or the user asks for a change to something already approved, ask before generating again.
+
+## Keep every prompt literal
+
+- Write a simple, direct script: one short scene description, then one line per time beat with one action each. Ask for exactly what the storyboard approved, nothing more.
+
+- Use only approved elements. Every thing named in a prompt must come from the approved cast sheet, scenario, countertop, utensils, container, food that falls in it or storyboard. Never add props, garnish, extra food, background objects, people, hands, animals, text or decoration, not even to make the scene richer.
+
+- Name each element once, with its approved description, and end the scene description with "Nothing else is in the scene."
+
+- Avoid open words that invite the generator to invent: busy, cluttered, detailed background, various, assorted, ingredients around, festive, decorated.
+
+- Check the prompt before delivering it: list every noun in it and remove any that was not approved.
+
+- When a result shows something that was not asked, reject it and repeat the same prompt adding that item to the exclusions. Never describe the scene again with new details.
 
 ## Write prompts that the chosen generator accepts
 

@@ -1,12 +1,12 @@
-# Perfis dos geradores — modo só prompts
+# Perfis dos geradores — {{muse:quando o Muse bloquear os vídeos||prompts:modo só prompts}}
 
-A skill escreve os prompts e o usuário gera na ferramenta que escolheu. Os dados
+{{muse:Use este arquivo só quando o Muse bloquear a geração de vídeos. A skill escreve os prompts dos vídeos e o usuário gera no app que escolheu; as imagens continuam vindo do Muse.||prompts:A skill escreve os prompts e o usuário gera na ferramenta que escolheu.}} Os dados
 abaixo foram conferidos em dezembro de 2026, nas páginas oficiais. Essas
 ferramentas mudam com frequência: confirme sempre com o usuário o que aparece na
 tela dele antes de planejar os takes.
 
 ## Como usar este arquivo
-1. Pergunte o gerador de imagem e o de vídeo (pergunta 0 do questionário).
+1. {{muse:Pergunte em qual app o usuário quer criar os vídeos (pergunta do bloqueio).||prompts:Pergunte o gerador de imagem e o de vídeo (pergunta 0 do questionário).}}
 2. Leia o perfil escolhido e confirme com o usuário: duração por take,
    resolução, formato 9:16, imagem inicial, imagem final, continuar clipe,
    imagens de referência, campo de prompt negativo e som.
@@ -45,6 +45,7 @@ tela dele antes de planejar os takes.
 - **1080x1920:** escolha 1080p na geração. Não precisa converter.
 - Fonte: https://kling.ai/quickstart/kling-4-model-user-guide
 
+<!--prompts-->
 ## Muse (Meta)
 - **Vídeo:** clipes de 4 a 30 segundos, melhor perto de 10 segundos, só 720p
   (720x1280 no 9:16), 24 fps, com som gerado junto.
@@ -54,6 +55,7 @@ tela dele antes de planejar os takes.
 - **1080x1920:** converta o vídeo final (seção "Entrega em 1080x1920").
 - Quem tem o Muse pode instalar a versão da skill que gera dentro dele.
 - Fonte: https://dev.meta.ai/docs/muse-video
+<!--/prompts-->
 
 ## Outro gerador
 Pergunte e anote na ficha do elenco:

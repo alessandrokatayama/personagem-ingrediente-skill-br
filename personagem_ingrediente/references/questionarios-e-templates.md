@@ -28,6 +28,15 @@ Prompts em inglês; questionários em português.
 Derreter e esfarelar podem entrar em qualquer nível, se o usuário aprovar.
 Em todos os níveis o nojo é cartunesco, nunca gráfico.
 
+### Bloqueio de vídeo do Muse — pergunte assim
+Mensagem exata do bloqueio:
+`Your video limit for the last 7 days has been reached. Please try again later.`
+("Seu limite de vídeos dos últimos 7 dias foi atingido. Tente novamente mais
+tarde.") Se o texto mudar, reconheça pelo sentido: prazo de espera, limite de
+vídeos ou data para tentar de novo. Pare e pergunte exatamente:
+Já que o Muse está bloqueando a criação de vídeos, em qual app deseja criar? Eu gero o prompt correto.
+Opções: Flow, Kling ou outro app. Depois da resposta, use o template C2.
+
 ### Pergunta 3 explicada — leia assim para o usuário (sem jargão)
 3) Quem vai sofrer a nojeira — e qual é o detalhe final engraçado?
 Nos vídeos do método, os personagens montam o prato expelindo os próprios
@@ -84,6 +93,7 @@ margin on all four sides, no body part cropped
 by any edge, feet planted on the countertop with a contact shadow, whole cast in
 sharp focus, no reflection of characters, no food in the [RECIPIENTE] yet, no text, no captions, no watermark, no logo, no brand names, no humans,
 no human hands, no extra characters, no ingredient inside another character.
+Nothing else is in the scene.
 ```
 
 ## C. Template — vídeo, um take (~10s)
@@ -130,6 +140,30 @@ APROVADAS NO STORYBOARD]. No narration, no music, no other words.
 
 No on-screen text, no captions, no watermark, no logo, no brand names.
 ```
+
+## C2. Template — vídeo simples para outro app
+Use para Flow, Kling ou outro app, quando o Muse bloquear a geração de vídeos.
+É um roteiro curto: só entra o que foi aprovado no storyboard. Antes de entregar,
+confira cada objeto do prompt contra a ficha do elenco e apague o que não foi
+aprovado. Se o app tiver campo de prompt negativo, mova a última linha para lá,
+só com os termos.
+```
+Animate the attached image. Keep it exactly as it is: the same [N] characters in
+the same places, the same [RECIPIENTE], the same [BANCADA] countertop and the
+same [ESTILO/PAÍS] kitchen. Vertical 9:16, [DURAÇÃO DO TAKE] seconds, static
+camera, no cuts, no zoom, no camera movement. 3D animated cartoon style.
+
+[0–X s]: [PERSONAGEM] [AÇÃO APROVADA]. The others only react with their faces.
+[X–Y s]: [PERSONAGEM] [AÇÃO APROVADA]. The others only react with their faces.
+[Y–fim]: [FINAL APROVADO, só no último take].
+
+Only these appear: [PERSONAGENS], [RECIPIENTE], [O QUE CAI NO RECIPIENTE],
+[BANCADA] and the kitchen of the image. Nothing else is in the scene.
+Sound: [EFEITOS APROVADOS]. No music, no voices, no on-screen text.
+No humans, no hands, no new objects, no extra characters, no watermark.
+```
+Anexe sempre a imagem certa: no take 1, o start frame aprovado; nos seguintes, o
+último frame aprovado do take anterior.
 
 ## D. Linha de exclusões (dentro do próprio prompt)
 O Muse não documenta um campo separado de prompt negativo. Os templates B e C já

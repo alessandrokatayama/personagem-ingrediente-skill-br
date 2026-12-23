@@ -15,6 +15,8 @@ derretendo os próprios ingredientes.
 
 **No Muse**, todas as imagens e todos os vídeos são criados exclusivamente pelo
 Muse. O vídeo vertical é entregue em 1080x1920, convertido do 720p que o Muse gera.
+Se o Muse bloquear a geração de vídeos (por exemplo, por 7 dias), a skill
+pergunta em qual app você quer criar e escreve os prompts dos vídeos para ele.
 
 **No Claude e no ChatGPT**, a skill não gera imagem nem vídeo. A primeira
 pergunta é em qual modelo vamos gerar as imagens e os vídeos: Flow, Kling, o
