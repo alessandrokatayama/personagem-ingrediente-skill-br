@@ -119,11 +119,30 @@ no human hands, no extra characters, no ingredient inside another character.
 Nothing else is in the scene.
 ```
 
+## B2. Template — quadro de ação (primeiro quadro do take 1)
+Gere depois de aprovar a imagem inicial, anexando ela. É a mesma cena, com a
+primeira ação do storyboard já no meio. Sem este quadro o vídeo abre parado, e
+muita gente sai antes da primeira piada. Entram só a ação e o que cai dela, como
+aprovados: nenhum personagem, objeto ou ingrediente a mais.
+```
+Edit the attached image. Keep everything exactly as it is: the same [N]
+characters, same shapes, faces, colors, sizes and places, same kitchen, same
+[BANCADA], same light and same camera. Change only this: [PERSONAGEM DA PRIMEIRA
+AÇÃO] is at the [RECIPIENTE], caught in the middle of [PRIMEIRA AÇÃO APROVADA],
+with [O QUE CAI] already falling and touching the inside of the [RECIPIENTE].
+The others stay in place and only react with their faces: [REAÇÕES APROVADAS].
+Every character fully visible head to feet. No text, no humans, no hands, no
+extra characters, no new objects. Nothing else is in the scene.
+```
+
 ## C. Template — vídeo, um take (~10s)
-Gere um take por vez. O take 1 parte do start frame aprovado; cada take seguinte
+Gere um take por vez. O take 1 parte do quadro de ação aprovado (B2); cada take seguinte
 continua o clipe aprovado {{muse:no Muse||prompts:no gerador escolhido}} a partir do último frame exato. Só o último
 take do vídeo traz o punchline e o final escolhido: nos outros takes, apague o
-trecho "LAST TAKE"; no último, apague só o rótulo.
+trecho "LAST TAKE"; no último, apague só o rótulo. O trecho "TAKE 1" segue a mesma
+regra: fica só no primeiro take, sem o rótulo.
+No take 1, a primeira linha começa em 0 com a ação já acontecendo e com som.
+Nunca escreva um trecho de espera, como "everyone waits".
 O loop é o recomeço do vídeo no player: nunca peça o corte de volta no prompt.
 Quando o take tiver derreter, esfarelar ou espremer, acrescente depois de "humor
 for all ages.": `Only exception: [PERSONAGEM] transforms exactly as written below,
@@ -148,10 +167,12 @@ cast in sharp focus, no reflection of characters. Strictly one character acts at
 time; the others stay in place and only do the reactions written below. Silly cartoon
 humor for all ages.
 
+TAKE 1: The action is already happening in the very first frame, and its sound is
+heard from the first instant. Nobody waits.
 [0–X s]: [QUEM AGE — ação da tabela E — o que cai no recipiente — reação dos outros]. SOUND: [EFEITOS].
 [X–Y s]: [PRÓXIMA AÇÃO]. SOUND: [EFEITOS].
 LAST TAKE: [Y–Z s]: [PUNCHLINE — o último detalhe sai do personagem errado
-e atinge o prato e os outros]. [Z–fim, pelo menos 1 s]: every character back in
+e atinge o prato e os outros]. [Z–fim, cerca de 1 s]: every character back in
 its own place, holding [FINAL ESCOLHIDO NO QUESTIONÁRIO].
 
 Audio (sounds only, the default): no dialogue, no narration, no music. Only
@@ -176,7 +197,7 @@ the same places, the same [RECIPIENTE], the same [BANCADA] countertop and the
 same [ESTILO/PAÍS] kitchen. Vertical 9:16, [DURAÇÃO DO TAKE] seconds, static
 camera, no cuts, no zoom, no camera movement. 3D animated cartoon style.
 
-[0–X s]: [PERSONAGEM] [AÇÃO APROVADA]. The others only react with their faces.
+[0–X s]: [PERSONAGEM] [AÇÃO APROVADA], already happening in the first frame (só no take 1). The others only react with their faces.
 [X–Y s]: [PERSONAGEM] [AÇÃO APROVADA]. The others only react with their faces.
 [Y–fim]: [FINAL APROVADO, só no último take].
 
@@ -185,7 +206,7 @@ Only these appear: [PERSONAGENS], [RECIPIENTE], [O QUE CAI NO RECIPIENTE],
 Sound: [EFEITOS APROVADOS]. No music, no voices, no on-screen text.
 No humans, no hands, no new objects, no extra characters, no watermark.
 ```
-Anexe sempre a imagem certa: no take 1, o start frame aprovado; nos seguintes, o
+Anexe sempre a imagem certa: no take 1, o quadro de ação aprovado (B2); nos seguintes, o
 último frame aprovado do take anterior.
 
 <!--muse-->

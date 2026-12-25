@@ -74,8 +74,10 @@
     takes. Luz e cor não mudam. Fundo é cenário, não personagem.
 25. **Cultura do prato.** Nome correto do prato e dos ingredientes, sem
     estereótipo ofensivo do país. Na dúvida, pergunta ou pede foto.
-26. **Gancho e reação final.** Primeira ação legível nos 2 primeiros segundos e
-    reação final segurada por pelo menos 1 segundo, para o punchline ser lido.
+26. **Gancho e reação final.** A primeira ação já está acontecendo no
+    quadro 1, com som, e nunca começa com o elenco esperando, andando ou se
+    preparando. A reação final dura cerca de 1 segundo, para o punchline ser
+    lido, e o vídeo acaba ali.
 27. **Junção fluida dos takes.** Ao juntar, a emenda precisa ser fluida e
     imperceptível, no máximo um corte seco limpo sobre a continuidade do último
     frame. Nada de salto, frame repetido, congelamento, mudança de posição ou
@@ -140,7 +142,7 @@
     e utensílio cortante ou perigoso ficam parados no cenário, sem movimento
     próprio e sem encostar em personagem.
 33. **Estimativa e plano B de geração.** Antes de gerar, estimar e avisar
-    quantas gerações do Muse o vídeo consome (imagem inicial + takes + margem
+    quantas gerações do Muse o vídeo consome (imagem inicial + quadro de ação + takes + margem
     de correção). Prompt recusado nunca é reenviado igual. Se o Muse errar o
     mesmo elemento 2 vezes seguidas, parar de repetir o prompt: suavizar a ação
     mantendo a piada, simplificar o movimento ou trocar o ângulo do punchline,
@@ -232,10 +234,10 @@ não cria detalhe novo. Informar ao usuário: "1080x1920, convertido de 720p".
 Quadrado: `scale=1080:1080`. Horizontal: `scale=1920:1080`.
 
 ## Storyboard por take (aprovar antes de gerar)
-Take __ de __ | Tamanho: ___ | Frame inicial: [start frame / último frame do take anterior]
+Take __ de __ | Tamanho: ___ | Frame inicial: [quadro de ação, no take 1 / último frame do take anterior]
 | Segundos | Quem age | Movimento exato (só este) | O que cai no recipiente | Reação de cada outro |
 |---|---|---|---|---|
-| 0–3 |  |  |  |  |
+| 0–3 (take 1: ação já em andamento no quadro 1) |  |  |  |  |
 | 3–7 |  |  |  |  |
 | 7–10 |  |  |  |  |
 Fora desta tabela, nenhum movimento acontece. Quem não tem reação escrita fica parado.
@@ -251,7 +253,7 @@ a mostarda deposita o zigzag dela, o pão joga a batata palha por cima de todos
 e termina orgulhoso com os demais cobertos de batata palha.
 
 ## Encadeamento de takes pelo último frame
-1. Gerar o take 1 a partir do start frame aprovado.
+1. Gerar o take 1 a partir do quadro de ação aprovado (template B2).
 2. Mostrar o take 1 e aguardar aprovação do usuário.
 3. Aprovado: extrair um print do **último frame exato** do take 1, salvar como
    `[prato]-take1-ultimo-frame.jpg` e mostrar ao usuário.

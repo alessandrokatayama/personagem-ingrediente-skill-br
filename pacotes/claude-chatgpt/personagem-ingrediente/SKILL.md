@@ -4,7 +4,7 @@ description: "Write ready-to-copy image and video prompts, for the generator the
 license: CC-BY-NC-4.0
 metadata:
   author: "Alessandro Katayama"
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Personagem-Ingrediente
@@ -87,7 +87,7 @@ The numbering below is the same as in [consistencia-e-storyboard.md](references/
 
 25. Respect the dish culture. Use the correct dish and ingredient names with no offensive country stereotype. When unsure about a name or custom, ask or request a photo, the same as for an unknown food.
 
-26. Hook fast and hold the ending. Make the first action readable in the first 2 seconds and hold the final reaction for at least 1 second, so the punchline reads.
+26. Hook on the first frame and end on the laugh. The first action is already happening in frame 1, with its sound, and never starts with the cast waiting, walking or getting ready. Hold the final reaction for about 1 second, so the punchline reads, and end there.
 
 27. Make every join fluid and imperceptible. When joining takes, cut cleanly on the exact last-frame continuity, with no jump, repeated frame, freeze, position shift, expression snap, camera move, audio click or gap, and never break the rhythm, the escalation or the punchline. Inspect frames and audio around every splice before delivering. Use a short crossfade only when the user chooses it for that join.
 
@@ -101,7 +101,7 @@ The numbering below is the same as in [consistencia-e-storyboard.md](references/
 
 32. Guard restricted ingredients and dangerous utensils. Alcohol, tobacco or any age-restricted ingredient never becomes a cute celebrated character; when a dish requires one, warn about platform restriction risk and continue only with explicit approval. Knives, fire, hot oil and sharp or dangerous utensils stay still in the scenery, with no movement of their own and never touching a character.
 
-33. Estimate generations and keep a plan B. Before generating, estimate and state how many generations the video will consume in the chosen generator: start frame, takes and a correction margin. A refused prompt is never sent again unchanged. When the chosen generator misses the same element twice in a row, stop repeating the prompt: soften the action while keeping the joke, simplify the movement or change the punchline angle, always with user approval. Never burn the user generation limit insisting on the same error.
+33. Estimate generations and keep a plan B. Before generating, estimate and state how many generations the video will consume in the chosen generator: start frame, action frame, takes and a correction margin. A refused prompt is never sent again unchanged. When the chosen generator misses the same element twice in a row, stop repeating the prompt: soften the action while keeping the joke, simplify the movement or change the punchline angle, always with user approval. Never burn the user generation limit insisting on the same error.
 
 34. Write prompts only. Never generate an image or a video yourself, never call an image or video tool and never choose the generator for the user. The user generates in the tool they chose, following "Write prompts, never generate" above, and sends the result back for checking.
 
@@ -189,6 +189,10 @@ Ask the six questions in this order, using the ready texts for questions 3 and 6
 
 - Show the start frame and wait for approval. Check it against the cast sheet character by character before presenting it. Fix only the element the user names and keep everything else unchanged.
 
+- Generate the action frame after the group start frame is approved, using template "B2. Template — quadro de ação" in [questionarios-e-templates.md](references/questionarios-e-templates.md). It is an edit of the approved start frame in which only the character of the first approved action has changed pose, caught in the middle of that action. Show it, wait for approval and use it as the first frame of take 1. A video that starts from the resting group frame opens still, whatever the prompt says. The group start frame stays the reference for the cast and is never used to open take 1.
+
+- Add nothing to make the opening stronger. The action frame shows only approved characters, the approved action and what it drops, exactly as in the storyboard.
+
 - Save the approved start frame and character bible as the series reference. Reuse both in later videos so the cast stays identical across the series.
 
 ## Save and reuse the cast
@@ -225,7 +229,7 @@ Ask the six questions in this order, using the ready texts for questions 3 and 6
 
 - Match the gross action to the ingredient physics. Liquids and creams vomit or pour, solids come out only downward from the small hole centered on the character backside, with the character turned a full 180 degrees, face hidden, backside pointing directly at the camera and down toward the container, never from the side of the body; for long upright characters, solids are spat out of the mouth one piece at a time, grains and crumbs are sprayed in an arc like a fart jet, powders are sneezed, vapor is burped, oil and syrup are sweated or cried, cheese and chocolate melt, cookies crumble and fillings squeeze in.
 
-- Build the timing as hook, assembly, escalation, punchline, reaction and loop, inside the approved number of takes. Open take 1 on the empty container, make each action a little grosser than the last, save the final detail for the wrong character and end on the ending the user chose in the questionnaire.
+- Build the timing as hook, assembly, escalation, punchline, reaction and loop, inside the approved number of takes. Open take 1 in the middle of the first approved action, with the first piece already falling into the still empty container, never on a cast that stands waiting. Make each action a little grosser than the last, save the final detail for the wrong character and end on the ending the user chose in the questionnaire.
 
 - Keep the tone cartoonish, never graphic. Describe the opening only as a small cartoon hole and keep reactions funny.
 
