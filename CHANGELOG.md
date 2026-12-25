@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.0 — 2026-12-24
+
+O vídeo passa a começar com a ação acontecendo. No primeiro vídeo publicado com a
+retenção medida, a primeira ação só começava em 1,6 s, e cerca de 37% de quem
+abriu saiu até os 2 segundos. Quem passou da abertura ficou.
+
+- Trava 26: a primeira ação já está em andamento no quadro 1, com som. Antes
+  bastava ser legível nos 2 primeiros segundos. A reação final dura cerca de 1
+  segundo e o vídeo acaba ali, porque houve outra queda no fim.
+- Novo template B2, o quadro de ação: uma edição da imagem inicial aprovada, com
+  a primeira ação no meio. O take 1 parte dele. Custa uma imagem a mais.
+- Templates C e C2 e storyboard: o take 1 nunca tem trecho de espera.
+- Continua proibido acrescentar personagem, objeto ou ingrediente à cena.
+
+É um vídeo só, com 225 views: a mudança ainda precisa ser confirmada nos próximos.
+
 ## 1.3.0 — 2026-12-23
 
 - Muse: quando o Muse bloquear a geração de vídeos (prazo de espera, como 7

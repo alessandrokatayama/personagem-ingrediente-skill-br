@@ -24,7 +24,8 @@ próprio Muse ou outro. Ela escreve cada prompt pronto para copiar, ajustado aos
 limites desse modelo, e confere a imagem ou o vídeo que você devolver.
 
 A skill conduz o método por questionário, monta a ficha do elenco e o
-storyboard, gera a imagem inicial para aprovação, salva o pacote de elenco,
+storyboard, gera a imagem inicial e o quadro de ação para aprovação (o vídeo já
+começa com a piada acontecendo), salva o pacote de elenco,
 gera o vídeo take a take encadeado pelo último frame exato e entrega legenda,
 título e hashtags. São **35 travas** de consistência — incluindo a checagem de
 personagens antes de gerar e novamente antes de apresentar qualquer imagem ou
